@@ -1,3 +1,5 @@
+Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory;;;Navid Abapour;;;2026/3088;;;last_week;;;none;;;2026-11-27;;;lattice
+Chord Reduction: Efficient Enumeration in Practical Lattice Attacks;;;Navid Abapour;;;2026/3087;;;last_week;;;none;;;2026-11-27;;;lattice
 Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;last_week;;;none;;;2026-11-27;;;lattice
 Parity Leakage and Sparse-Mask Sampling in Distorted-McEliece Pseudorandom Codes;;;Yongge Wang;;;2026/3068;;;last_week;;;none;;;2026-11-26;;;code
 Full Structure Recovery of Linearized Reed–Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2026/3067;;;last_week;;;none;;;2026-11-26;;;code
