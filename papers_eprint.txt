@@ -1,3 +1,4 @@
+Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;last_week;;;none;;;2026-11-27;;;lattice
 Parity Leakage and Sparse-Mask Sampling in Distorted-McEliece Pseudorandom Codes;;;Yongge Wang;;;2026/3068;;;last_week;;;none;;;2026-11-26;;;code
 Full Structure Recovery of Linearized Reed–Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2026/3067;;;last_week;;;none;;;2026-11-26;;;code
 One Algebra to Multiply Them All: Fast Homomorphic Linear Algebra in Every Encoding;;;Jonghoo Lee, Guillaume Hanrot, Seongsu Jeon;;;2026/3066;;;last_week;;;none;;;2026-11-26;;;lattice
@@ -30,9 +31,9 @@ High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlo
 A Two-Party Threshold Signature Scheme for Aigis-sig;;;Li Wang, Tihong Qin;;;2026/2987;;;last_week;;;none;;;2026-11-22;;;lattice
 Post-Quantum Self-Updatable Pseudonyms for Conditional Privacy-Preserving Authentication in VANETs From Lattice-Based Credentials;;;Rui Xiao, Xiaoying Jia;;;2026/2981;;;last_week;;;none;;;2026-11-22;;;lattice
 Chosen-Ciphertext Security for Nested Proxy Re-Encryption with Restricted Key Exposure;;;Haotian Yin, Jie Zhang;;;2026/2979;;;last_week;;;none;;;2026-11-22;;;lattice
-Exact Five-Class Paley Offsets and Sharper Nonlinearity Bounds Exceeding the Patterson-Wiedemann Direct-Sum Threshold;;;Filipe Martins Vono, André Oliveira Naufel de Toledo, Valéria Gonzaga Santos;;;2026/2975;;;last_week;;;none;;;2026-11-21;;;lattice
-Praxis: Practical Witness Encryption for NP;;;David Tse, Nikhil Vanjani, Psi Vesely;;;2026/2971;;;last_week;;;none;;;2026-11-21;;;lattice
-Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles Hidalgo, Justin Thaler, Markos Georghiades;;;2026/2970;;;last_week;;;none;;;2026-11-21;;;lattice
+Exact Five-Class Paley Offsets and Sharper Nonlinearity Bounds Exceeding the Patterson-Wiedemann Direct-Sum Threshold;;;Filipe Martins Vono, André Oliveira Naufel de Toledo, Valéria Gonzaga Santos;;;2026/2975;;;last_month;;;none;;;2026-11-21;;;lattice
+Praxis: Practical Witness Encryption for NP;;;David Tse, Nikhil Vanjani, Psi Vesely;;;2026/2971;;;last_month;;;none;;;2026-11-21;;;lattice
+Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles Hidalgo, Justin Thaler, Markos Georghiades;;;2026/2970;;;last_month;;;none;;;2026-11-21;;;lattice
 LatPRE: Compact Lattice-Based Proxy Re-Encryption with Security against Honest Re-Encryption Attacks;;;Hongxiao Wang, Mengting Yao, Ron Steinfeld, Muhammed F. Esgin, Amin Sakzad, Jian Weng;;;2026/2964;;;last_month;;;none;;;2026-11-20;;;lattice
 Non-Committing Attribute and Identity-Based Encryption: Constructions and Applications;;;Rishab Goyal, Fuyuki Kitagawa, Venkata Koppula, Ryo Nishimaki, Mahesh Sreekumar Rajasree, Takashi Yamakawa;;;2026/2963;;;last_month;;;none;;;2026-11-20;;;lattice
 How to Hash and Commit Real Values with Dynamic Precision;;;Binyi Chen, Yilei Chen, Zhenghao Guan, Wenjie Li;;;2026/2962;;;last_month;;;none;;;2026-11-20;;;lattice
@@ -115,8 +116,8 @@ Fast Provable Algorithms for Approximate CVP and Exact SVP on Random \(q\)-ary L
 Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption;;;Yongge Wang;;;2026/2710;;;last_month;;;none;;;2026-10-31;;;code
 Batched Threshold Predicate Encryption from Succinct LWE;;;Shayeef Murshid, Ramprasad Sarkar, Mriganka Mandal;;;2026/2697;;;last_month;;;none;;;2026-10-30;;;lattice
 Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2026/2690;;;last_month;;;none;;;2026-10-30;;;lattice
-Quasi-polynomial time algorithms for block basis reduction of linear codes;;;Kolesnikov N.S., Novoselov S.A.;;;2026/2685;;;last_month;;;none;;;2026-10-29;;;lattice
-High Precision Noise Cleaning for CKKS with Application to Asynchronous Threshold CKKS;;;Zhihao Li, Cheng Hong, Tao Wei;;;2026/2675;;;last_month;;;none;;;2026-10-29;;;lattice
+Quasi-polynomial time algorithms for block basis reduction of linear codes;;;Kolesnikov N.S., Novoselov S.A.;;;2026/2685;;;last_year;;;none;;;2026-10-29;;;lattice
+High Precision Noise Cleaning for CKKS with Application to Asynchronous Threshold CKKS;;;Zhihao Li, Cheng Hong, Tao Wei;;;2026/2675;;;last_year;;;none;;;2026-10-29;;;lattice
 Efficient SIMD SHAKE through Cost-Aware Permutation Scheduling;;;Hang Zhang, Ya Shi, Ying Liu, Xianhui Lu;;;2026/2666;;;last_year;;;none;;;2026-10-28;;;lattice
 Rerandomizable Garbling Beyond BHHO-KMHE and a Construction from LWE;;;Raphael Heitjohann, Jonas von der Heyden, Tibor Jager;;;2026/2664;;;last_year;;;none;;;2026-10-28;;;lattice
 Unshuffling Fisher-Yates: Practical Recovery of Length-128 Permutations and Application to ML-DSA;;;Jonas Schupp, Anna Baumeister, Antonia Wachter-Zeh, Georg Sigl;;;2026/2658;;;last_year;;;none;;;2026-10-27;;;lattice
@@ -885,6 +886,3 @@ SVP$_p$ is Deterministically NP-Hard for all $p > 2$, Even to Approximate Within
 Weight of Polynomial Products Mod $(X^n+1)$-Application to the HQC Cryptosystem-;;;Laila El Aimani;;;2025/2180;;;last_year;;;none;;;2025-12-01;;;code
 PQCUARK: A Scalar RISC-V ISA Extension for ML-KEM and ML-DSA;;;Xavier Carril, Alicia Manuel Pasoot, Emanuele Parisi, Carlos Andrés Lara-Niño, Oriol Farràs, Miquel Moretó;;;2025/2178;;;last_year;;;none;;;2025-12-01;;;lattice
 Extended Abstract: NICE-PAKE and TEMPO Instantiations from MLWE Rerandomizable Splittable KEMs;;;Nouri Alnahawi, Alexander Wiesmaier;;;2025/2175;;;last_year;;;none;;;2025-12-01;;;lattice
-Hybrid Subsupport Guessing: A New Hybrid Technique for the Rank Decoding Problem;;;Hugo Beeloo-Sauerbier Couvée, Antonia Wachter-Zeh, Violetta Weger;;;2025/2168;;;last_year;;;none;;;2025-11-28;;;code
-1-Adaptive Weak Pseudorandom Functions;;;Davide Li Calsi, Dominique Schröder, Julian Thomas;;;2025/2167;;;last_year;;;none;;;2025-11-28;;;lattice
-You Only Decapsulate Once: Ciphertext-Independent Single-Trace Passive Side-Channel Attacks on HQC;;;Zhenzhi Lai, Ruiyi Zhang, Zhiyuan Zhang, Julius Hermelink, Michael Schwarz, Van-Thuan Pham, Udaya Parampalli;;;2025/2162;;;last_year;;;none;;;2025-11-28;;;code

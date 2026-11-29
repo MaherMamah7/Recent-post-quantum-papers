@@ -32,7 +32,7 @@ Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Ve
 On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2611.04052;;;last_month;;;none;;;2026-11-02;;;lattice
 End-to-End NTT on FPGA for FHE Acceleration;;;Mohamed Allam, Thomas Spendlhofer, Hugo Sanz-González, Antonio J. Peña;;;2611.03325;;;last_month;;;none;;;2026-11-02;;;lattice
 Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach;;;Carl Benda, Eren Kurshan, Aydin Aysu, Paul Franzon;;;2611.01144;;;last_month;;;none;;;2026-10-31;;;lattice
-Syndrome Trellis Decryption in Post-Quantum Cryptography;;;Meir Ariel;;;2610.39873;;;last_month;;;none;;;2026-10-29;;;code
+Syndrome Trellis Decryption in Post-Quantum Cryptography;;;Meir Ariel;;;2610.39873;;;last_year;;;none;;;2026-10-29;;;code
 The use of post-quantum cryptography in the automotive context;;;Mariana do Carmo Barata Gonçalves, Valderi Reis Quietinho Leithardt;;;2610.38632;;;last_year;;;none;;;2026-10-28;;;lattice
 Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems;;;Parth Rajeshkumar Tandel, Elisabeth Fink;;;2610.38479;;;last_year;;;none;;;2026-10-28;;;code
 Rosemary: Efficient and Adaptable In-Storage Acceleration for Fully Homomorphic Encryption;;;Xuan Wang, Tianqi Zhang, Gabrielle De Micheli, Yujin Nam, Keming Fan, Augusto Vega, Minxuan Zhou, Tajana Rosing;;;2610.38262;;;last_year;;;none;;;2026-10-28;;;lattice
@@ -328,4 +328,3 @@ KyFrog: A High-Security LWE-Based KEM Inspired by ML-KEM;;;Victor Duarte Melo, W
 Hybrid Quantum-Classical Autoencoders for Unsupervised Network Intrusion Detection;;;Mohammad Arif Rasyidi, Omar Alhussein, Sami Muhaidat, Ernesto Damiani;;;2512.05069;;;last_year;;;https://github.com/arasyi/hqcae-network-intrusion-detection;;;2025-12-04;;;code
 Decryption Through Polynomial Ambiguity: Noise-Enhanced High-Memory Convolutional Codes for Post-Quantum Cryptography;;;Meir Ariel;;;2512.02822;;;last_year;;;none;;;2025-12-02;;;code
 A survey about Hidden Subgroup Problem from a mathematical and cryptographic perspective;;;Simone Dutto, Pietro Mercuri, Nadir Murru, Lorenzo Romano;;;2512.02087;;;last_year;;;none;;;2025-12-01;;;lattice
-Decoding Trombetti-Zhou codes: a new syndrome-based decoding approach;;;Chunlei Li, Angelica Piccirillo, Olga Polverino, Ferdinando Zullo;;;2511.23202;;;last_year;;;none;;;2025-11-28;;;code
