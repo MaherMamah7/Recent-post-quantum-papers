@@ -29,10 +29,10 @@ LARK: Smaller and Faster Lattice-Based PRG;;;Yu Zhang, Jingnan He, Yijian Liu, X
 One Type Fits All: A General Analysis of Representation Trees for Subset Sum, LWE and Decoding;;;Andre Esser;;;2026/2997;;;last_week;;;none;;;2026-11-23;;;code,lattice
 Decoding Cost Lens: Cost Estimation for Code-Based Cryptography;;;Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng, Bo Pang;;;2026/2994;;;last_week;;;none;;;2026-11-23;;;code
 Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery;;;Raullen Chai, Xinxin Fan;;;2026/2993;;;last_week;;;none;;;2026-11-23;;;code
-High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2026/2989;;;last_week;;;none;;;2026-11-22;;;lattice
-A Two-Party Threshold Signature Scheme for Aigis-sig;;;Li Wang, Tihong Qin;;;2026/2987;;;last_week;;;none;;;2026-11-22;;;lattice
-Post-Quantum Self-Updatable Pseudonyms for Conditional Privacy-Preserving Authentication in VANETs From Lattice-Based Credentials;;;Rui Xiao, Xiaoying Jia;;;2026/2981;;;last_week;;;none;;;2026-11-22;;;lattice
-Chosen-Ciphertext Security for Nested Proxy Re-Encryption with Restricted Key Exposure;;;Haotian Yin, Jie Zhang;;;2026/2979;;;last_week;;;none;;;2026-11-22;;;lattice
+High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2026/2989;;;last_month;;;none;;;2026-11-22;;;lattice
+A Two-Party Threshold Signature Scheme for Aigis-sig;;;Li Wang, Tihong Qin;;;2026/2987;;;last_month;;;none;;;2026-11-22;;;lattice
+Post-Quantum Self-Updatable Pseudonyms for Conditional Privacy-Preserving Authentication in VANETs From Lattice-Based Credentials;;;Rui Xiao, Xiaoying Jia;;;2026/2981;;;last_month;;;none;;;2026-11-22;;;lattice
+Chosen-Ciphertext Security for Nested Proxy Re-Encryption with Restricted Key Exposure;;;Haotian Yin, Jie Zhang;;;2026/2979;;;last_month;;;none;;;2026-11-22;;;lattice
 Exact Five-Class Paley Offsets and Sharper Nonlinearity Bounds Exceeding the Patterson-Wiedemann Direct-Sum Threshold;;;Filipe Martins Vono, André Oliveira Naufel de Toledo, Valéria Gonzaga Santos;;;2026/2975;;;last_month;;;none;;;2026-11-21;;;lattice
 Praxis: Practical Witness Encryption for NP;;;David Tse, Nikhil Vanjani, Psi Vesely;;;2026/2971;;;last_month;;;none;;;2026-11-21;;;lattice
 Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles Hidalgo, Justin Thaler, Markos Georghiades;;;2026/2970;;;last_month;;;none;;;2026-11-21;;;lattice
@@ -116,8 +116,8 @@ Efficient Polynomial Multiplier Architectures for ML-KEM on Resource-Constrained
 A Constant-Rate Compiler for Continual Memory Leakage;;;Shweta Agrawal, Anuja Modi, Rajeev Raghunath;;;2026/2715;;;last_month;;;none;;;2026-11-01;;;lattice
 Fast Provable Algorithms for Approximate CVP and Exact SVP on Random \(q\)-ary Lattices;;;Jiseung Kim, Junhyuk Kwon, Changmin Lee, JeongHwan Lee;;;2026/2711;;;last_month;;;none;;;2026-10-31;;;lattice
 Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption;;;Yongge Wang;;;2026/2710;;;last_month;;;none;;;2026-10-31;;;code
-Batched Threshold Predicate Encryption from Succinct LWE;;;Shayeef Murshid, Ramprasad Sarkar, Mriganka Mandal;;;2026/2697;;;last_month;;;none;;;2026-10-30;;;lattice
-Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2026/2690;;;last_month;;;none;;;2026-10-30;;;lattice
+Batched Threshold Predicate Encryption from Succinct LWE;;;Shayeef Murshid, Ramprasad Sarkar, Mriganka Mandal;;;2026/2697;;;last_year;;;none;;;2026-10-30;;;lattice
+Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2026/2690;;;last_year;;;none;;;2026-10-30;;;lattice
 Quasi-polynomial time algorithms for block basis reduction of linear codes;;;Kolesnikov N.S., Novoselov S.A.;;;2026/2685;;;last_year;;;none;;;2026-10-29;;;lattice
 High Precision Noise Cleaning for CKKS with Application to Asynchronous Threshold CKKS;;;Zhihao Li, Cheng Hong, Tao Wei;;;2026/2675;;;last_year;;;none;;;2026-10-29;;;lattice
 Efficient SIMD SHAKE through Cost-Aware Permutation Scheduling;;;Hang Zhang, Ya Shi, Ying Liu, Xianhui Lu;;;2026/2666;;;last_year;;;none;;;2026-10-28;;;lattice
