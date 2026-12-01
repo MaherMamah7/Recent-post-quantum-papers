@@ -3,10 +3,10 @@ Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applicatio
 Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_week;;;none;;;2026-11-25;;;lattice
 Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;last_week;;;none;;;2026-11-25;;;lattice
 A machine learning architecture for scaling of holographic quantum circuits;;;Cliff Sun, Michael L. Wall;;;2611.31867;;;last_week;;;none;;;2026-11-24;;;code
-High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2611.31335;;;last_week;;;none;;;2026-11-23;;;lattice
-From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV;;;Chiara Marcolla, Nadir Murru, Matilda Urani;;;2611.30499;;;last_week;;;none;;;2026-11-23;;;lattice
-Quantum-Resilient, PUF-Based, and Anonymity-Preserving Authentication and Key Agreement Scheme for UAV Networks;;;Bhavik Yadav, Bhavya Dixit, Gaurav S. Kasbekar;;;2611.30107;;;last_week;;;none;;;2026-11-23;;;lattice
-Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery;;;Raullen Chai, Xinxin Fan;;;2611.29958;;;last_week;;;none;;;2026-11-23;;;code
+High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2611.31335;;;last_month;;;none;;;2026-11-23;;;lattice
+From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV;;;Chiara Marcolla, Nadir Murru, Matilda Urani;;;2611.30499;;;last_month;;;none;;;2026-11-23;;;lattice
+Quantum-Resilient, PUF-Based, and Anonymity-Preserving Authentication and Key Agreement Scheme for UAV Networks;;;Bhavik Yadav, Bhavya Dixit, Gaurav S. Kasbekar;;;2611.30107;;;last_month;;;none;;;2026-11-23;;;lattice
+Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery;;;Raullen Chai, Xinxin Fan;;;2611.29958;;;last_month;;;none;;;2026-11-23;;;code
 NPUFHE: An Efficient CKKS Execution System for Ascend NPUs;;;Ke Chang, Jian Wang, Xuan Xu, Yijing Zong, Jiqiang Liu;;;2611.29353;;;last_month;;;none;;;2026-11-22;;;lattice
 AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs;;;Honghui You, Haoping Yang, Wenzhe Wang, Lei Ju;;;2611.29301;;;last_month;;;none;;;2026-11-22;;;lattice
 TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference;;;Honghui You, Haoping Yang, Wenzhe Wang, Lei Ju;;;2611.29244;;;last_month;;;none;;;2026-11-22;;;lattice
@@ -31,7 +31,7 @@ Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirill
 Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2611.04336;;;last_month;;;none;;;2026-11-03;;;lattice
 On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2611.04052;;;last_month;;;none;;;2026-11-02;;;lattice
 End-to-End NTT on FPGA for FHE Acceleration;;;Mohamed Allam, Thomas Spendlhofer, Hugo Sanz-González, Antonio J. Peña;;;2611.03325;;;last_month;;;none;;;2026-11-02;;;lattice
-Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach;;;Carl Benda, Eren Kurshan, Aydin Aysu, Paul Franzon;;;2611.01144;;;last_month;;;none;;;2026-10-31;;;lattice
+Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach;;;Carl Benda, Eren Kurshan, Aydin Aysu, Paul Franzon;;;2611.01144;;;last_year;;;none;;;2026-10-31;;;lattice
 Syndrome Trellis Decryption in Post-Quantum Cryptography;;;Meir Ariel;;;2610.39873;;;last_year;;;none;;;2026-10-29;;;code
 The use of post-quantum cryptography in the automotive context;;;Mariana do Carmo Barata Gonçalves, Valderi Reis Quietinho Leithardt;;;2610.38632;;;last_year;;;none;;;2026-10-28;;;lattice
 Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems;;;Parth Rajeshkumar Tandel, Elisabeth Fink;;;2610.38479;;;last_year;;;none;;;2026-10-28;;;code

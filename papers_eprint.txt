@@ -1,3 +1,5 @@
+$\ell_{\infty}$ norm SVP in $\widetilde{O}(3^n)$;;;Yiming Gao;;;2026/3099;;;last_week;;;none;;;2026-11-28;;;lattice
+Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification;;;Gaspard Billaud, Alexis Viandon, Gauthier Cler;;;2026/3095;;;last_week;;;none;;;2026-11-28;;;lattice
 Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory;;;Navid Abapour;;;2026/3088;;;last_week;;;none;;;2026-11-27;;;lattice
 Chord Reduction: Efficient Enumeration in Practical Lattice Attacks;;;Navid Abapour;;;2026/3087;;;last_week;;;none;;;2026-11-27;;;lattice
 Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;last_week;;;none;;;2026-11-27;;;lattice
@@ -23,12 +25,12 @@ EpochPIR: Low Amortized Communication PIR at Near-Optimal Throughput;;;Rasoul Ak
 Beskar: Efficient Threshold ML-DSA via Preprocessed Rejection Sampling;;;Sebastian Kolby, Claudio Orlandi, Stanislas Pawlak;;;2026/3023;;;last_week;;;none;;;2026-11-24;;;lattice
 Efficient and Verifiable One-Shot Secure Aggregation with Dynamic Client Participation;;;Fucai Luo;;;2026/3021;;;last_week;;;none;;;2026-11-24;;;lattice
 Remote Fault Attacks on PIOP-based Post-Quantum Digital Signatures using Statistical Ineffective Fault Analysis;;;Sönke Jendral, Mona Sobhani, Elena Dubrova;;;2026/3019;;;last_week;;;none;;;2026-11-24;;;lattice
-CHARTS: Compute-efficient Homomorphic Anonymous Routing with Tag Sums;;;Anthony Flath, Ke Wu;;;2026/3012;;;last_week;;;none;;;2026-11-23;;;lattice
-Representation-Aware Kleptographic Attacks on Post-Quantum Cryptography;;;Sayan Das, Suraj Mandal, Thales B. Paiva, Prasanna Ravi, Debapriya Basu Roy, Anupam Chattopadhyay, Shivam Bhasin;;;2026/3001;;;last_week;;;none;;;2026-11-23;;;code,lattice
-LARK: Smaller and Faster Lattice-Based PRG;;;Yu Zhang, Jingnan He, Yijian Liu, Xianhui Lu, Dongshu Cai, Kunpeng Wang;;;2026/3000;;;last_week;;;none;;;2026-11-23;;;lattice
-One Type Fits All: A General Analysis of Representation Trees for Subset Sum, LWE and Decoding;;;Andre Esser;;;2026/2997;;;last_week;;;none;;;2026-11-23;;;code,lattice
-Decoding Cost Lens: Cost Estimation for Code-Based Cryptography;;;Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng, Bo Pang;;;2026/2994;;;last_week;;;none;;;2026-11-23;;;code
-Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery;;;Raullen Chai, Xinxin Fan;;;2026/2993;;;last_week;;;none;;;2026-11-23;;;code
+CHARTS: Compute-efficient Homomorphic Anonymous Routing with Tag Sums;;;Anthony Flath, Ke Wu;;;2026/3012;;;last_month;;;none;;;2026-11-23;;;lattice
+Representation-Aware Kleptographic Attacks on Post-Quantum Cryptography;;;Sayan Das, Suraj Mandal, Thales B. Paiva, Prasanna Ravi, Debapriya Basu Roy, Anupam Chattopadhyay, Shivam Bhasin;;;2026/3001;;;last_month;;;none;;;2026-11-23;;;code,lattice
+LARK: Smaller and Faster Lattice-Based PRG;;;Yu Zhang, Jingnan He, Yijian Liu, Xianhui Lu, Dongshu Cai, Kunpeng Wang;;;2026/3000;;;last_month;;;none;;;2026-11-23;;;lattice
+One Type Fits All: A General Analysis of Representation Trees for Subset Sum, LWE and Decoding;;;Andre Esser;;;2026/2997;;;last_month;;;none;;;2026-11-23;;;code,lattice
+Decoding Cost Lens: Cost Estimation for Code-Based Cryptography;;;Tianrui Wang, Anyu Wang, Yuxuan Li, Qicheng Teng, Bo Pang;;;2026/2994;;;last_month;;;none;;;2026-11-23;;;code
+Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery;;;Raullen Chai, Xinxin Fan;;;2026/2993;;;last_month;;;none;;;2026-11-23;;;code
 High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2026/2989;;;last_month;;;none;;;2026-11-22;;;lattice
 A Two-Party Threshold Signature Scheme for Aigis-sig;;;Li Wang, Tihong Qin;;;2026/2987;;;last_month;;;none;;;2026-11-22;;;lattice
 Post-Quantum Self-Updatable Pseudonyms for Conditional Privacy-Preserving Authentication in VANETs From Lattice-Based Credentials;;;Rui Xiao, Xiaoying Jia;;;2026/2981;;;last_month;;;none;;;2026-11-22;;;lattice
@@ -114,8 +116,8 @@ Kaiburr: ML-KEM at (much) higher security;;;Swechchha Adhikari, Vadim Lyubashevs
 On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2026/2727;;;last_month;;;none;;;2026-11-02;;;lattice
 Efficient Polynomial Multiplier Architectures for ML-KEM on Resource-Constrained FPGAs;;;Hossein Naderi Varandi, Raziye Salarifard;;;2026/2726;;;last_month;;;none;;;2026-11-02;;;lattice
 A Constant-Rate Compiler for Continual Memory Leakage;;;Shweta Agrawal, Anuja Modi, Rajeev Raghunath;;;2026/2715;;;last_month;;;none;;;2026-11-01;;;lattice
-Fast Provable Algorithms for Approximate CVP and Exact SVP on Random \(q\)-ary Lattices;;;Jiseung Kim, Junhyuk Kwon, Changmin Lee, JeongHwan Lee;;;2026/2711;;;last_month;;;none;;;2026-10-31;;;lattice
-Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption;;;Yongge Wang;;;2026/2710;;;last_month;;;none;;;2026-10-31;;;code
+Fast Provable Algorithms for Approximate CVP and Exact SVP on Random \(q\)-ary Lattices;;;Jiseung Kim, Junhyuk Kwon, Changmin Lee, JeongHwan Lee;;;2026/2711;;;last_year;;;none;;;2026-10-31;;;lattice
+Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption;;;Yongge Wang;;;2026/2710;;;last_year;;;none;;;2026-10-31;;;code
 Batched Threshold Predicate Encryption from Succinct LWE;;;Shayeef Murshid, Ramprasad Sarkar, Mriganka Mandal;;;2026/2697;;;last_year;;;none;;;2026-10-30;;;lattice
 Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2026/2690;;;last_year;;;none;;;2026-10-30;;;lattice
 Quasi-polynomial time algorithms for block basis reduction of linear codes;;;Kolesnikov N.S., Novoselov S.A.;;;2026/2685;;;last_year;;;none;;;2026-10-29;;;lattice
