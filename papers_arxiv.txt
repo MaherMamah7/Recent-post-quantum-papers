@@ -1,8 +1,11 @@
-Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_week;;;none;;;2026-11-25;;;code
-Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_week;;;none;;;2026-11-25;;;lattice
-Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_week;;;none;;;2026-11-25;;;lattice
-Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;last_week;;;none;;;2026-11-25;;;lattice
-A machine learning architecture for scaling of holographic quantum circuits;;;Cliff Sun, Michael L. Wall;;;2611.31867;;;last_week;;;none;;;2026-11-24;;;code
+McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_week;;;none;;;2026-12-02;;;code
+Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_week;;;none;;;2026-12-01;;;lattice
+Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_week;;;none;;;2026-11-30;;;code,lattice
+Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_month;;;none;;;2026-11-25;;;code
+Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_month;;;none;;;2026-11-25;;;lattice
+Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_month;;;none;;;2026-11-25;;;lattice
+Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;last_month;;;none;;;2026-11-25;;;lattice
+A machine learning architecture for scaling of holographic quantum circuits;;;Cliff Sun, Michael L. Wall;;;2611.31867;;;last_month;;;none;;;2026-11-24;;;code
 High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2611.31335;;;last_month;;;none;;;2026-11-23;;;lattice
 From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV;;;Chiara Marcolla, Nadir Murru, Matilda Urani;;;2611.30499;;;last_month;;;none;;;2026-11-23;;;lattice
 Quantum-Resilient, PUF-Based, and Anonymity-Preserving Authentication and Key Agreement Scheme for UAV Networks;;;Bhavik Yadav, Bhavya Dixit, Gaurav S. Kasbekar;;;2611.30107;;;last_month;;;none;;;2026-11-23;;;lattice
@@ -29,8 +32,8 @@ From Claws to Conferences: Device-Independent Key Agreement Beyond Non-Signaling
 Rank-metric intersecting codes;;;Martino Borello, Martin Scotti, Lune Vila;;;2611.05059;;;last_month;;;none;;;2026-11-03;;;code
 Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese, Emanuele Rodolà;;;2611.04488;;;last_month;;;none;;;2026-11-03;;;lattice
 Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2611.04336;;;last_month;;;none;;;2026-11-03;;;lattice
-On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2611.04052;;;last_month;;;none;;;2026-11-02;;;lattice
-End-to-End NTT on FPGA for FHE Acceleration;;;Mohamed Allam, Thomas Spendlhofer, Hugo Sanz-González, Antonio J. Peña;;;2611.03325;;;last_month;;;none;;;2026-11-02;;;lattice
+On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2611.04052;;;last_year;;;none;;;2026-11-02;;;lattice
+End-to-End NTT on FPGA for FHE Acceleration;;;Mohamed Allam, Thomas Spendlhofer, Hugo Sanz-González, Antonio J. Peña;;;2611.03325;;;last_year;;;none;;;2026-11-02;;;lattice
 Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach;;;Carl Benda, Eren Kurshan, Aydin Aysu, Paul Franzon;;;2611.01144;;;last_year;;;none;;;2026-10-31;;;lattice
 Syndrome Trellis Decryption in Post-Quantum Cryptography;;;Meir Ariel;;;2610.39873;;;last_year;;;none;;;2026-10-29;;;code
 The use of post-quantum cryptography in the automotive context;;;Mariana do Carmo Barata Gonçalves, Valderi Reis Quietinho Leithardt;;;2610.38632;;;last_year;;;none;;;2026-10-28;;;lattice
@@ -236,7 +239,6 @@ Subcodes of Lambda-Gabidulin Codes for Compact-Ciphertext Cryptography;;;Freddy 
 Near-Codewords Aware Bit Flipping Decoding of QC-MDPC Codes;;;Alessio Baldelli, Marco Baldi, Davide De Zuane, Paolo Santini;;;2604.18247;;;last_year;;;none;;;2026-04-20;;;code
 The dimensions of Schur squares of HRS codes;;;Haojie Gu, Zhihao Zhu, Jun Zhang;;;2604.17864;;;last_year;;;none;;;2026-04-20;;;code
 Privacy-Preserving Product-Quantized Approximate Nearest Neighbor Search Framework for Large-scale Datasets via A Hybrid of Fully Homomorphic Encryption and Trusted Execution Environment;;;Shozo Saeki, Minoru Kawahara, Hirohisa Aman;;;2604.17816;;;last_year;;;none;;;2026-04-20;;;lattice
-Quantum-Resistant Quantum Teleportation;;;Xin Jin, Nitish Kumar Chandra, Mohadeseh Azari, Jinglei Cheng, Zilin Shen, Kaushik P. Seshadreesan, Junyu Liu;;;2604.16101;;;last_year;;;none;;;2026-04-17;;;lattice
 Module Lattice Security (Part I): Unconditional Verification of Weber's Conjecture for $k \le 12$;;;Ming-Xing Luo;;;2604.15858;;;last_year;;;none;;;2026-04-17;;;lattice
 Accessible Quantum Correlations Under Complexity Constraints;;;Álvaro Yángüez, Noam Avidan, Jan Kochanowski, Thomas A. Hahn;;;2604.15540;;;last_year;;;none;;;2026-04-16;;;lattice
 Distinguishers for Skew and Linearized Reed-Solomon Codes;;;Felicitas Hörmann, Anna-Lena Horlemann;;;2604.12954;;;last_year;;;none;;;2026-04-14;;;code
@@ -326,5 +328,3 @@ Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Priva
 Security Analysis of Integer Learning with Errors with Rejection Sampling;;;Kyle Yates, Antsa Pierrottet, Abdullah Al Mamun, Ryann Cartor, Mashrur Chowdhury, Shuhong Gao;;;2512.08172;;;last_year;;;none;;;2025-12-09;;;lattice
 KyFrog: A High-Security LWE-Based KEM Inspired by ML-KEM;;;Victor Duarte Melo, Willian J. Buchanan;;;2512.06411;;;last_year;;;https://github.com/victormeloasm/kyfrog;;;2025-12-06;;;lattice
 Hybrid Quantum-Classical Autoencoders for Unsupervised Network Intrusion Detection;;;Mohammad Arif Rasyidi, Omar Alhussein, Sami Muhaidat, Ernesto Damiani;;;2512.05069;;;last_year;;;https://github.com/arasyi/hqcae-network-intrusion-detection;;;2025-12-04;;;code
-Decryption Through Polynomial Ambiguity: Noise-Enhanced High-Memory Convolutional Codes for Post-Quantum Cryptography;;;Meir Ariel;;;2512.02822;;;last_year;;;none;;;2025-12-02;;;code
-A survey about Hidden Subgroup Problem from a mathematical and cryptographic perspective;;;Simone Dutto, Pietro Mercuri, Nadir Murru, Lorenzo Romano;;;2512.02087;;;last_year;;;none;;;2025-12-01;;;lattice

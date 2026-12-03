@@ -1,3 +1,7 @@
+HElix: Low-Overhead Homomorphic Genome Search with MinHash and Bloom Filters;;;Rostin Shokri, Charles Gouert, Nektarios Georgios Tsoutsos;;;2026/3114;;;last_week;;;none;;;2026-11-29;;;lattice
+It Works in Practice, But Does It Work in Theory? An Audit of Lattice-Based Signatures;;;Radhika Garg;;;2026/3113;;;last_week;;;none;;;2026-11-29;;;lattice
+Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures;;;Zhaohui Cheng, Bo Dan, Kaixin Xiong;;;2026/3112;;;last_week;;;none;;;2026-11-29;;;lattice
+ML-KEM’s Failure Probability is Tiny, Provably;;;Damien Stehlé;;;2026/3104;;;last_week;;;none;;;2026-11-28;;;lattice
 $\ell_{\infty}$ norm SVP in $\widetilde{O}(3^n)$;;;Yiming Gao;;;2026/3099;;;last_week;;;none;;;2026-11-28;;;lattice
 Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification;;;Gaspard Billaud, Alexis Viandon, Gauthier Cler;;;2026/3095;;;last_week;;;none;;;2026-11-28;;;lattice
 Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory;;;Navid Abapour;;;2026/3088;;;last_week;;;none;;;2026-11-27;;;lattice
@@ -11,20 +15,20 @@ Exploring Redundant PMNS Arithmetic for Side-Channel Leakage Reduction in ML-DSA
 On the NP-Completeness of Worst-Case (2,1)-Quasi-Cyclic Syndrome Decoding;;;Tianrui Wang, Anyu Wang, Xiaoyun Wang;;;2026/3059;;;last_week;;;none;;;2026-11-26;;;code
 BIFOLD: Memory-Efficient Homomorphic CNN Inference over Bivariate Rings;;;Rostin Shokri, Nektarios Georgios Tsoutsos;;;2026/3054;;;last_week;;;none;;;2026-11-26;;;lattice
 One-Bit-per-Gate Distributed Garbling and Constant-Round Malicious MPC;;;Hanjun Li, Huijia Lin, George Lu;;;2026/3052;;;last_week;;;none;;;2026-11-26;;;lattice
-Resource-Aware Deployment of NIST Additional PQC Signatures on Automotive ECUs;;;Dominik Marchsreiter, Georg Carle;;;2026/3049;;;last_week;;;none;;;2026-11-25;;;lattice
-Forging Encrypted Linear Checksums in Verifiable FHE: A Cryptanalysis of DataSeal;;;Jiseok Bang, Seungkwang Lee;;;2026/3047;;;last_week;;;none;;;2026-11-25;;;lattice
-Anamorphic Broadcast Encryption, Revisited;;;Dennis Faut, Chuanwei Lin, Tapas Pal, Andy Rupp;;;2026/3045;;;last_week;;;none;;;2026-11-25;;;lattice
-Quorus 2.0: Practical and Scalable Threshold Signature Scheme for NIST-Standardized ML-DSA;;;Alexander Bienstock, Leo de Castro, Antigoni Polychroniadou, Akash Shah, Akira Takahashi;;;2026/3044;;;last_week;;;none;;;2026-11-25;;;lattice
-Anamorphism Beyond One-To-One Messaging: PKE with Public-Key Anamorphic Broadcast Encryption;;;Xuan Thanh Do, Gaspard Meunier, Giuseppe Persiano, Duong Hieu Phan, Moti Yung;;;2026/3040;;;last_week;;;none;;;2026-11-25;;;lattice
-LUTune: Automated Lookup Table Optimization for Efficient TFHE-Based ML Inference;;;Rostin Shokri, Nektarios Georgios Tsoutsos;;;2026/3037;;;last_week;;;none;;;2026-11-25;;;lattice
-Dovetail: Group-Action Adaptor Signatures via a Heterogeneous Two-Block Construction;;;Kexiang Xiong, Gang Tang, Jie Chen, Debiao He;;;2026/3036;;;last_week;;;none;;;2026-11-25;;;code
-Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2026/3034;;;last_week;;;none;;;2026-11-25;;;lattice
-FLoRA: LoRA Fine-Tuning for Language Models under Fully Homomorphic Encryption;;;Omar Ahmed, Nektarios Georgios Tsoutsos;;;2026/3033;;;last_week;;;none;;;2026-11-25;;;lattice
-Adams Bridge is Falling Down: A New Chosen Ciphertext Side-Channel Attack on the PQC Accelerator;;;Ruize Wang, Aikata, Péter Horváth, Thomas Szymkowiak, Markku-Juhani Saarinen, Lejla Batina;;;2026/3027;;;last_week;;;none;;;2026-11-24;;;lattice
-EpochPIR: Low Amortized Communication PIR at Near-Optimal Throughput;;;Rasoul Akhavan Mahdavi, Sarvar Patel, Joon Young Seo, Kevin Yeo;;;2026/3025;;;last_week;;;none;;;2026-11-24;;;lattice
-Beskar: Efficient Threshold ML-DSA via Preprocessed Rejection Sampling;;;Sebastian Kolby, Claudio Orlandi, Stanislas Pawlak;;;2026/3023;;;last_week;;;none;;;2026-11-24;;;lattice
-Efficient and Verifiable One-Shot Secure Aggregation with Dynamic Client Participation;;;Fucai Luo;;;2026/3021;;;last_week;;;none;;;2026-11-24;;;lattice
-Remote Fault Attacks on PIOP-based Post-Quantum Digital Signatures using Statistical Ineffective Fault Analysis;;;Sönke Jendral, Mona Sobhani, Elena Dubrova;;;2026/3019;;;last_week;;;none;;;2026-11-24;;;lattice
+Resource-Aware Deployment of NIST Additional PQC Signatures on Automotive ECUs;;;Dominik Marchsreiter, Georg Carle;;;2026/3049;;;last_month;;;none;;;2026-11-25;;;lattice
+Forging Encrypted Linear Checksums in Verifiable FHE: A Cryptanalysis of DataSeal;;;Jiseok Bang, Seungkwang Lee;;;2026/3047;;;last_month;;;none;;;2026-11-25;;;lattice
+Anamorphic Broadcast Encryption, Revisited;;;Dennis Faut, Chuanwei Lin, Tapas Pal, Andy Rupp;;;2026/3045;;;last_month;;;none;;;2026-11-25;;;lattice
+Quorus 2.0: Practical and Scalable Threshold Signature Scheme for NIST-Standardized ML-DSA;;;Alexander Bienstock, Leo de Castro, Antigoni Polychroniadou, Akash Shah, Akira Takahashi;;;2026/3044;;;last_month;;;none;;;2026-11-25;;;lattice
+Anamorphism Beyond One-To-One Messaging: PKE with Public-Key Anamorphic Broadcast Encryption;;;Xuan Thanh Do, Gaspard Meunier, Giuseppe Persiano, Duong Hieu Phan, Moti Yung;;;2026/3040;;;last_month;;;none;;;2026-11-25;;;lattice
+LUTune: Automated Lookup Table Optimization for Efficient TFHE-Based ML Inference;;;Rostin Shokri, Nektarios Georgios Tsoutsos;;;2026/3037;;;last_month;;;none;;;2026-11-25;;;lattice
+Dovetail: Group-Action Adaptor Signatures via a Heterogeneous Two-Block Construction;;;Kexiang Xiong, Gang Tang, Jie Chen, Debiao He;;;2026/3036;;;last_month;;;none;;;2026-11-25;;;code
+Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2026/3034;;;last_month;;;none;;;2026-11-25;;;lattice
+FLoRA: LoRA Fine-Tuning for Language Models under Fully Homomorphic Encryption;;;Omar Ahmed, Nektarios Georgios Tsoutsos;;;2026/3033;;;last_month;;;none;;;2026-11-25;;;lattice
+Adams Bridge is Falling Down: A New Chosen Ciphertext Side-Channel Attack on the PQC Accelerator;;;Ruize Wang, Aikata, Péter Horváth, Thomas Szymkowiak, Markku-Juhani Saarinen, Lejla Batina;;;2026/3027;;;last_month;;;none;;;2026-11-24;;;lattice
+EpochPIR: Low Amortized Communication PIR at Near-Optimal Throughput;;;Rasoul Akhavan Mahdavi, Sarvar Patel, Joon Young Seo, Kevin Yeo;;;2026/3025;;;last_month;;;none;;;2026-11-24;;;lattice
+Beskar: Efficient Threshold ML-DSA via Preprocessed Rejection Sampling;;;Sebastian Kolby, Claudio Orlandi, Stanislas Pawlak;;;2026/3023;;;last_month;;;none;;;2026-11-24;;;lattice
+Efficient and Verifiable One-Shot Secure Aggregation with Dynamic Client Participation;;;Fucai Luo;;;2026/3021;;;last_month;;;none;;;2026-11-24;;;lattice
+Remote Fault Attacks on PIOP-based Post-Quantum Digital Signatures using Statistical Ineffective Fault Analysis;;;Sönke Jendral, Mona Sobhani, Elena Dubrova;;;2026/3019;;;last_month;;;none;;;2026-11-24;;;lattice
 CHARTS: Compute-efficient Homomorphic Anonymous Routing with Tag Sums;;;Anthony Flath, Ke Wu;;;2026/3012;;;last_month;;;none;;;2026-11-23;;;lattice
 Representation-Aware Kleptographic Attacks on Post-Quantum Cryptography;;;Sayan Das, Suraj Mandal, Thales B. Paiva, Prasanna Ravi, Debapriya Basu Roy, Anupam Chattopadhyay, Shivam Bhasin;;;2026/3001;;;last_month;;;none;;;2026-11-23;;;code,lattice
 LARK: Smaller and Faster Lattice-Based PRG;;;Yu Zhang, Jingnan He, Yijian Liu, Xianhui Lu, Dongshu Cai, Kunpeng Wang;;;2026/3000;;;last_month;;;none;;;2026-11-23;;;lattice
@@ -113,9 +117,9 @@ PS-BKZ: Decoupling Outer Propagation and Local Processing in BKZ by Parameter Se
 Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese, Emanuele Rodolà;;;2026/2735;;;last_month;;;none;;;2026-11-03;;;lattice
 FixSampZ: A Fixed-Point Hardware-Efficient Discrete Gaussian Sampler for Falcon Signatures;;;Pushpendra Singh, Akshara K B, Utsav Banerjee, Navin Kashyap;;;2026/2731;;;last_month;;;none;;;2026-11-03;;;lattice
 Kaiburr: ML-KEM at (much) higher security;;;Swechchha Adhikari, Vadim Lyubashevsky, Peter Schwabe;;;2026/2730;;;last_month;;;none;;;2026-11-03;;;lattice
-On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2026/2727;;;last_month;;;none;;;2026-11-02;;;lattice
-Efficient Polynomial Multiplier Architectures for ML-KEM on Resource-Constrained FPGAs;;;Hossein Naderi Varandi, Raziye Salarifard;;;2026/2726;;;last_month;;;none;;;2026-11-02;;;lattice
-A Constant-Rate Compiler for Continual Memory Leakage;;;Shweta Agrawal, Anuja Modi, Rajeev Raghunath;;;2026/2715;;;last_month;;;none;;;2026-11-01;;;lattice
+On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2026/2727;;;last_year;;;none;;;2026-11-02;;;lattice
+Efficient Polynomial Multiplier Architectures for ML-KEM on Resource-Constrained FPGAs;;;Hossein Naderi Varandi, Raziye Salarifard;;;2026/2726;;;last_year;;;none;;;2026-11-02;;;lattice
+A Constant-Rate Compiler for Continual Memory Leakage;;;Shweta Agrawal, Anuja Modi, Rajeev Raghunath;;;2026/2715;;;last_year;;;none;;;2026-11-01;;;lattice
 Fast Provable Algorithms for Approximate CVP and Exact SVP on Random \(q\)-ary Lattices;;;Jiseung Kim, Junhyuk Kwon, Changmin Lee, JeongHwan Lee;;;2026/2711;;;last_year;;;none;;;2026-10-31;;;lattice
 Hidden Curves and Short Duals: Cubic Jets, Dual Leaks, and the Limits of Masked-Code Encryption;;;Yongge Wang;;;2026/2710;;;last_year;;;none;;;2026-10-31;;;code
 Batched Threshold Predicate Encryption from Succinct LWE;;;Shayeef Murshid, Ramprasad Sarkar, Mriganka Mandal;;;2026/2697;;;last_year;;;none;;;2026-10-30;;;lattice
@@ -884,9 +888,3 @@ Vectorized SVE2 Optimization of the Post-Quantum Signature ML-DSA on ARMv9-A Arc
 On $k$-sum algorithms for $\{-1,1\}^m$ vectors;;;Pabasara Athukorala, Steven D. Galbraith;;;2025/2201;;;last_year;;;none;;;2025-12-05;;;lattice
 Privacy-Preserving Identifier Checking in 5G;;;Marcel D.S.K. Gräfenstein, Stefan Köpsell, Maryam Zarezadeh;;;2025/2200;;;last_year;;;none;;;2025-12-05;;;lattice
 Refined Modelling of the Primal Attack, and Variants Against Module-Learning With Errors;;;Paola de Perthuis, Filip Trenkić;;;2025/2195;;;last_year;;;none;;;2025-12-03;;;lattice
-An Improved Quantum Algorithm for 3-Tuple Lattice Sieving;;;Lynn Engelberts, Yanlin Chen, Amin Shiraz Gilani, Maya-Iggy van Hoof, Stacey Jeffery, Ronald de Wolf;;;2025/2189;;;last_year;;;none;;;2025-12-02;;;lattice
-Hardware Implementation of Stealthy and Lightweight Backdoor for CRYSTALS-Kyber;;;Suraj Mandal, Prasanna Ravi, M Dhilipkumar, Debapriya Basu Roy, Anupam Chattopadhyay;;;2025/2183;;;last_year;;;none;;;2025-12-02;;;lattice
-SVP$_p$ is Deterministically NP-Hard for all $p > 2$, Even to Approximate Within a Factor of $2^{\log^{1-\varepsilon} n}$;;;Isaac M Hair, Amit Sahai;;;2025/2181;;;last_year;;;none;;;2025-12-01;;;lattice
-Weight of Polynomial Products Mod $(X^n+1)$-Application to the HQC Cryptosystem-;;;Laila El Aimani;;;2025/2180;;;last_year;;;none;;;2025-12-01;;;code
-PQCUARK: A Scalar RISC-V ISA Extension for ML-KEM and ML-DSA;;;Xavier Carril, Alicia Manuel Pasoot, Emanuele Parisi, Carlos Andrés Lara-Niño, Oriol Farràs, Miquel Moretó;;;2025/2178;;;last_year;;;none;;;2025-12-01;;;lattice
-Extended Abstract: NICE-PAKE and TEMPO Instantiations from MLWE Rerandomizable Splittable KEMs;;;Nouri Alnahawi, Alexander Wiesmaier;;;2025/2175;;;last_year;;;none;;;2025-12-01;;;lattice
