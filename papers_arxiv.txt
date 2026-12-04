@@ -1,3 +1,5 @@
+Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_week;;;none;;;2026-12-03;;;lattice
+An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_week;;;none;;;2026-12-03;;;code
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_week;;;none;;;2026-12-02;;;code
 Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_week;;;none;;;2026-12-01;;;lattice
 Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_week;;;none;;;2026-11-30;;;code,lattice
@@ -28,10 +30,10 @@ Evasive subspaces, minimal rank-metric codes and subspace designs via auxiliary 
 Few-Weight Linear Sets and Divisibility of Rank-Metric Codes;;;Jan De Beule, Leen Demuys, Ferdinando Zullo, Olga Polverino;;;2611.08044;;;last_month;;;none;;;2026-11-05;;;code
 Solving a non-abelian hidden subgroup problem on a trapped-ion quantum computer: the power of the measurement basis;;;Oliver O'Brien;;;2611.06716;;;last_month;;;none;;;2026-11-04;;;lattice
 Private key sieves for improved attacks on RSA;;;Markus Hittmeir;;;2611.06427;;;last_month;;;none;;;2026-11-04;;;lattice
-From Claws to Conferences: Device-Independent Key Agreement Beyond Non-Signaling;;;Suvradip Chakraborty;;;2611.05509;;;last_month;;;none;;;2026-11-03;;;lattice
-Rank-metric intersecting codes;;;Martino Borello, Martin Scotti, Lune Vila;;;2611.05059;;;last_month;;;none;;;2026-11-03;;;code
-Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese, Emanuele Rodolà;;;2611.04488;;;last_month;;;none;;;2026-11-03;;;lattice
-Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2611.04336;;;last_month;;;none;;;2026-11-03;;;lattice
+From Claws to Conferences: Device-Independent Key Agreement Beyond Non-Signaling;;;Suvradip Chakraborty;;;2611.05509;;;last_year;;;none;;;2026-11-03;;;lattice
+Rank-metric intersecting codes;;;Martino Borello, Martin Scotti, Lune Vila;;;2611.05059;;;last_year;;;none;;;2026-11-03;;;code
+Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese, Emanuele Rodolà;;;2611.04488;;;last_year;;;none;;;2026-11-03;;;lattice
+Gaussian Difference Dynamics: Breaking the $2^{n/2}$ Barrier for the Shortest Vector Problem and Discrete Gaussian Sampling;;;Yiming Gao, Xuyuan Han, Honggang Hu;;;2611.04336;;;last_year;;;none;;;2026-11-03;;;lattice
 On the (Quantum) Communication Complexity of Secure MPC from a Random Oracle;;;Alexander Hoover, Giuseppe Persiano, Kevin Yeo;;;2611.04052;;;last_year;;;none;;;2026-11-02;;;lattice
 End-to-End NTT on FPGA for FHE Acceleration;;;Mohamed Allam, Thomas Spendlhofer, Hugo Sanz-González, Antonio J. Peña;;;2611.03325;;;last_year;;;none;;;2026-11-02;;;lattice
 Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Shield Approach;;;Carl Benda, Eren Kurshan, Aydin Aysu, Paul Franzon;;;2611.01144;;;last_year;;;none;;;2026-10-31;;;lattice
