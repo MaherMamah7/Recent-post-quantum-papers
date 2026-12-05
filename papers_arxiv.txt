@@ -28,8 +28,8 @@ A Privacy-Preserving UAV-Assisted Secure Wireless Communication and Computing Sy
 CAROUSEL: GPU-Accelerated Private Vector Search via Homomorphic Sketching;;;Sohaib, Divyakant Agrawal, Amr El Abbadi, Soamar Homsi;;;2611.10622;;;last_month;;;none;;;2026-11-07;;;lattice
 Evasive subspaces, minimal rank-metric codes and subspace designs via auxiliary fields;;;Alessandro Giannoni;;;2611.08627;;;last_month;;;none;;;2026-11-05;;;code
 Few-Weight Linear Sets and Divisibility of Rank-Metric Codes;;;Jan De Beule, Leen Demuys, Ferdinando Zullo, Olga Polverino;;;2611.08044;;;last_month;;;none;;;2026-11-05;;;code
-Solving a non-abelian hidden subgroup problem on a trapped-ion quantum computer: the power of the measurement basis;;;Oliver O'Brien;;;2611.06716;;;last_month;;;none;;;2026-11-04;;;lattice
-Private key sieves for improved attacks on RSA;;;Markus Hittmeir;;;2611.06427;;;last_month;;;none;;;2026-11-04;;;lattice
+Solving a non-abelian hidden subgroup problem on a trapped-ion quantum computer: the power of the measurement basis;;;Oliver O'Brien;;;2611.06716;;;last_year;;;none;;;2026-11-04;;;lattice
+Private key sieves for improved attacks on RSA;;;Markus Hittmeir;;;2611.06427;;;last_year;;;none;;;2026-11-04;;;lattice
 From Claws to Conferences: Device-Independent Key Agreement Beyond Non-Signaling;;;Suvradip Chakraborty;;;2611.05509;;;last_year;;;none;;;2026-11-03;;;lattice
 Rank-metric intersecting codes;;;Martino Borello, Martin Scotti, Lune Vila;;;2611.05059;;;last_year;;;none;;;2026-11-03;;;code
 Perseus: A Full-Stack System for Homomorphic Model Inference;;;Alessandro Zirilli, Davide Marincione, Evgenios M. Kornaropoulos, Giuseppe Ateniese, Emanuele Rodolà;;;2611.04488;;;last_year;;;none;;;2026-11-03;;;lattice
@@ -329,4 +329,3 @@ Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference;;;Siddharth
 Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference;;;Karthik Garimella, Negar Neda, Austin Ebel, Nandan Kumar Jha, Brandon Reagen;;;2512.11135;;;last_year;;;https://github.com/baahl-nyu/orion;;;2025-12-11;;;lattice
 Security Analysis of Integer Learning with Errors with Rejection Sampling;;;Kyle Yates, Antsa Pierrottet, Abdullah Al Mamun, Ryann Cartor, Mashrur Chowdhury, Shuhong Gao;;;2512.08172;;;last_year;;;none;;;2025-12-09;;;lattice
 KyFrog: A High-Security LWE-Based KEM Inspired by ML-KEM;;;Victor Duarte Melo, Willian J. Buchanan;;;2512.06411;;;last_year;;;https://github.com/victormeloasm/kyfrog;;;2025-12-06;;;lattice
-Hybrid Quantum-Classical Autoencoders for Unsupervised Network Intrusion Detection;;;Mohammad Arif Rasyidi, Omar Alhussein, Sami Muhaidat, Ernesto Damiani;;;2512.05069;;;last_year;;;https://github.com/arasyi/hqcae-network-intrusion-detection;;;2025-12-04;;;code
