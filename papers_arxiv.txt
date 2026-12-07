@@ -1,4 +1,6 @@
+Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_week;;;none;;;2026-12-04;;;code
 Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_week;;;none;;;2026-12-03;;;lattice
+Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai;;;2612.06371;;;last_week;;;none;;;2026-12-03;;;lattice
 An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_week;;;none;;;2026-12-03;;;code
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_week;;;none;;;2026-12-02;;;code
 Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_week;;;none;;;2026-12-01;;;lattice
@@ -328,4 +330,3 @@ OptHQC: Optimize HQC for High-Performance Post-Quantum Cryptography;;;Ben Dong, 
 Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference;;;Siddharth Jayashankar, Joshua Kim, Michael B. Sullivan, Wenting Zheng, Dimitrios Skarlatos;;;2512.11269;;;last_year;;;https://github.com/CMU-CAOS/Cerium;;;2025-12-12;;;lattice
 Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference;;;Karthik Garimella, Negar Neda, Austin Ebel, Nandan Kumar Jha, Brandon Reagen;;;2512.11135;;;last_year;;;https://github.com/baahl-nyu/orion;;;2025-12-11;;;lattice
 Security Analysis of Integer Learning with Errors with Rejection Sampling;;;Kyle Yates, Antsa Pierrottet, Abdullah Al Mamun, Ryann Cartor, Mashrur Chowdhury, Shuhong Gao;;;2512.08172;;;last_year;;;none;;;2025-12-09;;;lattice
-KyFrog: A High-Security LWE-Based KEM Inspired by ML-KEM;;;Victor Duarte Melo, Willian J. Buchanan;;;2512.06411;;;last_year;;;https://github.com/victormeloasm/kyfrog;;;2025-12-06;;;lattice
