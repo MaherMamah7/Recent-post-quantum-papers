@@ -1,3 +1,5 @@
+Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_week;;;none;;;2026-12-09;;;lattice
+Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_week;;;none;;;2026-12-06;;;code
 ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_week;;;none;;;2026-12-05;;;lattice
