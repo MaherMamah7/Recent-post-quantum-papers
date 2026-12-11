@@ -1,12 +1,15 @@
+Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_week;;;none;;;2026-12-10;;;code
+Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_week;;;none;;;2026-12-09;;;lattice
 Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_week;;;none;;;2026-12-09;;;lattice
 Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_week;;;none;;;2026-12-06;;;code
 ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_week;;;none;;;2026-12-05;;;lattice
 Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_week;;;none;;;2026-12-04;;;code
-Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_week;;;none;;;2026-12-03;;;lattice
-Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai;;;2612.06371;;;last_week;;;none;;;2026-12-03;;;lattice
-An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_week;;;none;;;2026-12-03;;;code
+Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_month;;;none;;;2026-12-03;;;lattice
+Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai;;;2612.06371;;;last_month;;;none;;;2026-12-03;;;lattice
+An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_month;;;none;;;2026-12-03;;;code
+A sharp bound for quasi-orthogonal bases of six-dimensional lattices;;;Pengjie Zhong, Jinquan Luo;;;2612.15583;;;last_month;;;none;;;2026-12-02;;;lattice
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_month;;;none;;;2026-12-02;;;code
 Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_month;;;none;;;2026-12-01;;;lattice
 Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_month;;;none;;;2026-11-30;;;code,lattice
