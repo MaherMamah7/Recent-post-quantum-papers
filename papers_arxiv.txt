@@ -5,7 +5,7 @@ Signed fan equivalence and cohomological rigidity for certain generalized Bott m
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_week;;;none;;;2026-12-06;;;code
 ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_week;;;none;;;2026-12-05;;;lattice
-Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_week;;;none;;;2026-12-04;;;code
+Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_month;;;none;;;2026-12-04;;;code
 Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_month;;;none;;;2026-12-03;;;lattice
 Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai;;;2612.06371;;;last_month;;;none;;;2026-12-03;;;lattice
 An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_month;;;none;;;2026-12-03;;;code
@@ -31,8 +31,8 @@ Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouya
 Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_month;;;none;;;2026-11-17;;;lattice
 The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_month;;;none;;;2026-11-15;;;code
 New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams;;;Yong Jin, Yuhao Ning, Dengming Xu, Chengming Duan;;;2611.19070;;;last_month;;;none;;;2026-11-14;;;code
-Latroids on Young's Lattice;;;Gianira N. Alfarano, Sebastian Degen;;;2611.15501;;;last_month;;;none;;;2026-11-11;;;code
-An Architecture for Real-Time Quantum Error Correction with Neutral Atoms;;;X. Wang, Y. Jing, Z. Yu, S. Wang, D. Niu, Y. Liu, T. Xiao, A. Yang, J. Han, Y. Wu, X. Lv;;;2611.15104;;;last_month;;;none;;;2026-11-11;;;code
+Latroids on Young's Lattice;;;Gianira N. Alfarano, Sebastian Degen;;;2611.15501;;;last_year;;;none;;;2026-11-11;;;code
+An Architecture for Real-Time Quantum Error Correction with Neutral Atoms;;;X. Wang, Y. Jing, Z. Yu, S. Wang, D. Niu, Y. Liu, T. Xiao, A. Yang, J. Han, Y. Wu, X. Lv;;;2611.15104;;;last_year;;;none;;;2026-11-11;;;code
 An Agile Homomorphic Encryption and ML-KEM Scheme for Privacy-Preserving Health Data Processing;;;Daniel Resende, Nadia El Mrabet, Ulrich K{ü}hne;;;2611.12367;;;last_year;;;none;;;2026-11-09;;;lattice
 A Privacy-Preserving UAV-Assisted Secure Wireless Communication and Computing System Based on Fully Homomorphic Encryption;;;Quanxi Zhou, Wencan Mao, Ye Tao, Manabu Tsukada, Kensuke Fukuda, Yusheng Ji;;;2611.12064;;;last_year;;;none;;;2026-11-09;;;lattice
 CAROUSEL: GPU-Accelerated Private Vector Search via Homomorphic Sketching;;;Sohaib, Divyakant Agrawal, Amr El Abbadi, Soamar Homsi;;;2611.10622;;;last_year;;;none;;;2026-11-07;;;lattice
@@ -336,4 +336,3 @@ Certified-Everlasting Quantum NIZK Proofs;;;Nikhil Pappu;;;2512.13628;;;last_yea
 The maximum number of nonzero weights of linear rank-metric codes;;;Chiara Castello, Paolo Santonastaso, Martin Scotti;;;2512.13162;;;last_year;;;none;;;2025-12-15;;;code
 OptHQC: Optimize HQC for High-Performance Post-Quantum Cryptography;;;Ben Dong, Hui Feng, Qian Wang;;;2512.12904;;;last_year;;;none;;;2025-12-15;;;code
 Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference;;;Siddharth Jayashankar, Joshua Kim, Michael B. Sullivan, Wenting Zheng, Dimitrios Skarlatos;;;2512.11269;;;last_year;;;https://github.com/CMU-CAOS/Cerium;;;2025-12-12;;;lattice
-Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference;;;Karthik Garimella, Negar Neda, Austin Ebel, Nandan Kumar Jha, Brandon Reagen;;;2512.11135;;;last_year;;;https://github.com/baahl-nyu/orion;;;2025-12-11;;;lattice
