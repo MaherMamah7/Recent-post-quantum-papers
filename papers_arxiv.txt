@@ -4,7 +4,7 @@ Products of five consecutive integers equal to products of two or four consecuti
 Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_week;;;none;;;2026-12-06;;;code
-ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_week;;;none;;;2026-12-05;;;lattice
+ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_month;;;none;;;2026-12-05;;;lattice
 Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_month;;;none;;;2026-12-04;;;code
 Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_month;;;none;;;2026-12-03;;;lattice
 Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman Kalai, Yael Tauman Kalai;;;2612.06371;;;last_month;;;none;;;2026-12-03;;;lattice
@@ -335,4 +335,3 @@ A distance-free approach to generalized weights;;;Andrea Di Giusto, Elisa Gorla,
 Certified-Everlasting Quantum NIZK Proofs;;;Nikhil Pappu;;;2512.13628;;;last_year;;;none;;;2025-12-15;;;lattice
 The maximum number of nonzero weights of linear rank-metric codes;;;Chiara Castello, Paolo Santonastaso, Martin Scotti;;;2512.13162;;;last_year;;;none;;;2025-12-15;;;code
 OptHQC: Optimize HQC for High-Performance Post-Quantum Cryptography;;;Ben Dong, Hui Feng, Qian Wang;;;2512.12904;;;last_year;;;none;;;2025-12-15;;;code
-Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference;;;Siddharth Jayashankar, Joshua Kim, Michael B. Sullivan, Wenting Zheng, Dimitrios Skarlatos;;;2512.11269;;;last_year;;;https://github.com/CMU-CAOS/Cerium;;;2025-12-12;;;lattice
