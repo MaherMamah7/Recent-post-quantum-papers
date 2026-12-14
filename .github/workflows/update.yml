@@ -23,6 +23,9 @@ jobs:
         run: python3 scraper/scrape.py --days 400
 
       - name: Commit refreshed data
+        # Still commit when one source failed: the scraper never overwrites a
+        # file with a failed/partial harvest, so whatever changed is good data.
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
