@@ -1,9 +1,12 @@
+CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_week;;;none;;;2026-12-11;;;lattice
+Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_week;;;none;;;2026-12-10;;;lattice
 Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_week;;;none;;;2026-12-10;;;code
 Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_week;;;none;;;2026-12-09;;;lattice
 Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_week;;;none;;;2026-12-09;;;lattice
 Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
+Learning from Modular Bits with an Application to Post-Quantum Encryption;;;Rustem Takhanov;;;2612.17488;;;last_week;;;none;;;2026-12-08;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
-High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_week;;;none;;;2026-12-06;;;code
+High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_month;;;none;;;2026-12-06;;;code
 ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_month;;;none;;;2026-12-05;;;lattice
 Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_month;;;none;;;2026-12-04;;;code
 Improved quantum algorithm for factoring integers with Jacobi symbol;;;Priyanka Mukhopadhyay, Patrick Rall, Elisa B. Marty, Hari Krovi;;;2612.06046;;;last_month;;;none;;;2026-12-03;;;lattice
@@ -33,6 +36,7 @@ The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-ran
 New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams;;;Yong Jin, Yuhao Ning, Dengming Xu, Chengming Duan;;;2611.19070;;;last_month;;;none;;;2026-11-14;;;code
 Latroids on Young's Lattice;;;Gianira N. Alfarano, Sebastian Degen;;;2611.15501;;;last_year;;;none;;;2026-11-11;;;code
 An Architecture for Real-Time Quantum Error Correction with Neutral Atoms;;;X. Wang, Y. Jing, Z. Yu, S. Wang, D. Niu, Y. Liu, T. Xiao, A. Yang, J. Han, Y. Wu, X. Lv;;;2611.15104;;;last_year;;;none;;;2026-11-11;;;code
+Hidden in Plain Sight: Privacy-Enhanced Computing Through Register Renaming;;;Ahmed Nematallah, Stefanos Kaxiras;;;2611.12570;;;last_year;;;none;;;2026-11-09;;;lattice
 An Agile Homomorphic Encryption and ML-KEM Scheme for Privacy-Preserving Health Data Processing;;;Daniel Resende, Nadia El Mrabet, Ulrich K{ü}hne;;;2611.12367;;;last_year;;;none;;;2026-11-09;;;lattice
 A Privacy-Preserving UAV-Assisted Secure Wireless Communication and Computing System Based on Fully Homomorphic Encryption;;;Quanxi Zhou, Wencan Mao, Ye Tao, Manabu Tsukada, Kensuke Fukuda, Yusheng Ji;;;2611.12064;;;last_year;;;none;;;2026-11-09;;;lattice
 CAROUSEL: GPU-Accelerated Private Vector Search via Homomorphic Sketching;;;Sohaib, Divyakant Agrawal, Amr El Abbadi, Soamar Homsi;;;2611.10622;;;last_year;;;none;;;2026-11-07;;;lattice
