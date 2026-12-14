@@ -27,6 +27,7 @@ import html
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -200,13 +201,24 @@ def clean(text):
 # HTTP helper
 # --------------------------------------------------------------------------
 
-def http_get(url, retries=4):
+def http_get(url, retries=6):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     last_err = None
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 return resp.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            last_err = e
+            # OAI-PMH flow control: 503 (or 429) with a Retry-After header
+            # means "come back in N seconds", not "fail".
+            wait = 2 * (attempt + 1)
+            if e.code in (429, 503):
+                try:
+                    wait = max(wait, min(int(e.headers.get("Retry-After", "")), 300))
+                except ValueError:
+                    wait = max(wait, 30)
+            time.sleep(wait)
         except Exception as e:  # noqa: BLE001 - network flakiness, retry
             last_err = e
             time.sleep(2 * (attempt + 1))
@@ -323,9 +335,21 @@ def fetch_eprint(now, lookback_days):
     }
     url = EPRINT_OAI + "?" + urllib.parse.urlencode(base)
     papers = {}
+    pages = 0
     while True:
         xml = http_get(url)
         root = ET.fromstring(xml)
+        err = root.find("oai:error", OAI_NS)
+        if err is not None:
+            code = err.get("code", "")
+            if code == "noRecordsMatch":
+                break
+            # e.g. badResumptionToken, badArgument: the harvest is incomplete.
+            # Records arrive oldest-first, so a partial harvest is almost all
+            # >1-year-old papers and would write an (almost) empty file.
+            raise RuntimeError(f"ePrint OAI error {code}: {(err.text or '').strip()} "
+                               f"after {pages} page(s), {len(papers)} papers")
+        pages += 1
         for rec in root.findall(".//oai:record", OAI_NS):
             header = rec.find("oai:header", OAI_NS)
             if header is not None and header.get("status") == "deleted":
@@ -417,6 +441,33 @@ def write_file(path, papers, now):
     return len(lines)
 
 
+def _count_lines(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return sum(1 for line in f if line.strip())
+    except FileNotFoundError:
+        return 0
+
+
+def harvest(fetch, out_path, label, now, days, min_ratio=0.5):
+    """Fetch and write one source. Keeps the existing file if the fetch
+    fails or returns far fewer papers than last time. Returns success."""
+    try:
+        papers = fetch(now, days)
+    except Exception as e:  # noqa: BLE001
+        print(f"  {label} harvest FAILED, keeping old {out_path}: {e}", file=sys.stderr)
+        return False
+    new = sum(1 for p in papers if date_class_for(p["date"], now))
+    old = _count_lines(out_path)
+    if old and new < old * min_ratio:
+        print(f"  {label}: only {new} papers vs {old} last time; looks like a partial "
+              f"harvest, keeping old {out_path}", file=sys.stderr)
+        return False
+    n = write_file(out_path, papers, now)
+    print(f"  wrote {n} {label} papers -> {out_path}", file=sys.stderr)
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--days", type=int, default=DEFAULT_LOOKBACK_DAYS,
@@ -433,18 +484,17 @@ def main():
         print("nothing to do", file=sys.stderr)
         return
 
+    failed = False
     if not args.skip_eprint:
         print("Harvesting IACR ePrint (OAI-PMH)...", file=sys.stderr)
-        eprint = fetch_eprint(now, args.days)
-        n = write_file(args.eprint_out, eprint, now)
-        print(f"  wrote {n} ePrint papers -> {args.eprint_out}", file=sys.stderr)
+        failed |= not harvest(fetch_eprint, args.eprint_out, "ePrint", now, args.days)
 
     if not args.skip_arxiv:
         print("Harvesting arXiv (Atom API)...", file=sys.stderr)
-        arxiv = fetch_arxiv(now, args.days)
-        n = write_file(args.arxiv_out, arxiv, now)
-        print(f"  wrote {n} arXiv papers -> {args.arxiv_out}", file=sys.stderr)
+        failed |= not harvest(fetch_arxiv, args.arxiv_out, "arXiv", now, args.days)
 
+    if failed:
+        sys.exit(1)  # make the failure visible in GitHub Actions
 
 if __name__ == "__main__":
     main()
