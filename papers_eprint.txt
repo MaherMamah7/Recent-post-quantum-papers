@@ -20,11 +20,11 @@ EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging;;;Katina
 Vayu: Efficient Privacy-Preserving Text Generation with KV Cache;;;Lawrence Lim, Sohaib, Vikas Kalagi, Divyakant Agrawal, Amr El Abbadi;;;2026/3266;;;last_week;;;none;;;2026-12-09;;;lattice
 Survival of the Compressible: Breaking the Compression Barrier in Hertzbleed Analysis of Standardized ML-KEM;;;Tianrun Yu, Ruoyu Ding, Chi Cheng, Yanbin Pan, Jian Weng;;;2026/3259;;;last_week;;;none;;;2026-12-08;;;lattice
 Breaking LBSP, a Lattice-Based Batch-Verifiable Signature Scheme for VANETs;;;Abhilash M H;;;2026/3257;;;last_week;;;none;;;2026-12-08;;;lattice
-Approximate Common Divisors and Learning with Errors: The Cost and Benefit of Integrality;;;Nick Howgrave-Graham;;;2026/3249;;;last_week;;;none;;;2026-12-07;;;lattice
-Amortizing SDitH Proofs: Direct Sums and Joint Signatures;;;Alessandro Budroni, Maja Lie, Benjamin Marsh;;;2026/3247;;;last_week;;;none;;;2026-12-07;;;code
-If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;last_week;;;none;;;2026-12-07;;;lattice
-Fast Batch Bootstrapping in CKKS;;;Jung Hee Cheon, Minsik Kang, Junho Lee;;;2026/3239;;;last_week;;;none;;;2026-12-07;;;lattice
-Argonaut: Large-Batch Amortized Circuit Bootstrapping via NTRU;;;Hongyu Wang, Zhiwei Wang, Haoqi He, Lutan Zhao, Rui Hou;;;2026/3237;;;last_week;;;none;;;2026-12-07;;;lattice
+Approximate Common Divisors and Learning with Errors: The Cost and Benefit of Integrality;;;Nick Howgrave-Graham;;;2026/3249;;;last_month;;;none;;;2026-12-07;;;lattice
+Amortizing SDitH Proofs: Direct Sums and Joint Signatures;;;Alessandro Budroni, Maja Lie, Benjamin Marsh;;;2026/3247;;;last_month;;;none;;;2026-12-07;;;code
+If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;last_month;;;none;;;2026-12-07;;;lattice
+Fast Batch Bootstrapping in CKKS;;;Jung Hee Cheon, Minsik Kang, Junho Lee;;;2026/3239;;;last_month;;;none;;;2026-12-07;;;lattice
+Argonaut: Large-Batch Amortized Circuit Bootstrapping via NTRU;;;Hongyu Wang, Zhiwei Wang, Haoqi He, Lutan Zhao, Rui Hou;;;2026/3237;;;last_month;;;none;;;2026-12-07;;;lattice
 LDLWE: An LWE-Based PKE/KEM Using Low-Density Lattice Codes;;;Reza hooshmand, Sajjad Alizadeh, Mohammad Sadegh Ahmadi;;;2026/3232;;;last_month;;;none;;;2026-12-06;;;lattice
 AESOP: Post-Quantum Oblivious PRFs from NIST Assumptions;;;Hongrui Cui, Xiaojie Guo, Xiao Wang, Kang Yang, Yibin Yang, Yu Yu, Wenhao Zhang;;;2026/3223;;;last_month;;;none;;;2026-12-05;;;lattice
 Don’t Prove ML-DSA, Rerandomize It: Device Binding for Post-Quantum Anonymous Credentials;;;Silvio Dragone, Sebastian Faller, Anja Lehmann, Vadim Lyubashevsky, Antonio Merino-Gallardo, Raphael Polig;;;2026/3219;;;last_month;;;none;;;2026-12-05;;;lattice
@@ -126,8 +126,8 @@ Recovering HQC Secret Key from Distance Spectrum using Side-Channel Attack;;;Mag
 From Decoding Leakage to Full Key Recovery: A Single-Trace Attack on FALCON;;;Merve Karabulut, Panasayya Yalla, Reza Azarderakhsh, Mehran Mozaffari Kermani;;;2026/2908;;;last_month;;;none;;;2026-11-16;;;lattice
 Bounds of Falcon's Fast Fourier Sampler with Fixed-Point Arithmetic;;;Vincent Hwang;;;2026/2902;;;last_month;;;none;;;2026-11-15;;;lattice
 Communication-Efficient Threshold-CKKS Aggregation for Secure Cross-Silo Federated Learning;;;Jihyung Kook, Dokyeong Kang, Eunsang Lee;;;2026/2897;;;last_month;;;none;;;2026-11-15;;;lattice
-Concrete Quantum Circuit Implementations and Resource Estimates for the Quantum 3 and 4-Sieves;;;MohamadAli Khajeian;;;2026/2895;;;last_month;;;none;;;2026-11-14;;;lattice
-Phase-Hiding Programmable Bootstrapping with Online Client Assistance;;;Xingke Chai;;;2026/2892;;;last_month;;;none;;;2026-11-14;;;lattice
+Concrete Quantum Circuit Implementations and Resource Estimates for the Quantum 3 and 4-Sieves;;;MohamadAli Khajeian;;;2026/2895;;;last_year;;;none;;;2026-11-14;;;lattice
+Phase-Hiding Programmable Bootstrapping with Online Client Assistance;;;Xingke Chai;;;2026/2892;;;last_year;;;none;;;2026-11-14;;;lattice
 FALCON-PARE: Full-Range Side-Channel Key Recovery of Falcon via Prior-Enhanced Evidence;;;Shuyi Chen, Yuejun Liu, Jingdian Ming, Wei Cheng, Yuhan Zhao, Yongbin Zhou;;;2026/2888;;;last_year;;;none;;;2026-11-13;;;lattice
 Homomorphic Encryption and Bootstrapping for Real Matrices over Conjugate-Invariant Rings;;;Ilaria Chillotti, Hyojun Kim, Yeongmin Lee, Yongwoo Lee, Damien Ligier;;;2026/2887;;;last_year;;;none;;;2026-11-13;;;lattice
 Revisiting homomorphic AES evaluation with Hybrid Byte-Bit Packing;;;Lu Zhang, Xuan Shen, Ruida Wang, Xianhui Lu, Yin Zhang, Chao Li, Shaojing Fu;;;2026/2885;;;last_year;;;none;;;2026-11-13;;;lattice
@@ -832,7 +832,7 @@ Quantum Oracle Distribution Switching and Applications to Falcon and Ring Signat
 Tight Reductions for SIS-with-Hints Assumptions with Applications to Anonymous Credentials;;;Ngoc Khanh Nguyen, Jan Niklas Siemer;;;2026/291;;;last_year;;;none;;;2026-02-17;;;lattice
 How (not) to Switch FHE Schemes: Framework and Attacks in the IND-CPA-D Model;;;Giacomo Santato, Riccardo Zanotto;;;2026/285;;;last_year;;;none;;;2026-02-17;;;lattice
 On the Concrete Hardness Gap Between MLWE and LWE;;;Tabitha Ogilvie;;;2026/279;;;last_year;;;none;;;2026-02-16;;;lattice
-PhantomCrypt: Composing Existence and Content Deniability with Post-Quantum Envelope;;;Shahzad Ahmad, Stefan Rass, Zahra Seyedi;;;2026/275;;;last_year;;;none;;;2026-02-16;;;lattice
+PhantomCrypt: Content Deniability, Existence Deniability, and Hidden Secrets under a Post-Quantum Envelope;;;Shahzad Ahmad, Stefan Rass, Zahra Seyedi;;;2026/275;;;last_year;;;none;;;2026-02-16;;;lattice
 Weighted Cryptography with Weight-Independent Complexity;;;Aarushi Goel, Swagata Sasmal, Mingyuan Wang;;;2026/273;;;last_year;;;none;;;2026-02-16;;;lattice
 Exact Error Analysis for Blind Rotation in Fully Homomorphic Encryption;;;Sin Kim, Seunghwan Lee, Dohyuk Kim, Dong-Joon Shin;;;2026/269;;;last_year;;;none;;;2026-02-16;;;lattice
 One Pair to Rule Them All: Towards an Optimal Algorithm for Solving Code Equivalence via Codeword Search;;;Alessandro Budroni, Andre Esser;;;2026/268;;;last_year;;;none;;;2026-02-16;;;code
