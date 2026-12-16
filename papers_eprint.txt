@@ -18,8 +18,8 @@ Argand: Graph Compilation and Level-Aware Key-Switching for Complex-Packed CKKS 
 Hiding the Edges: Homomorphically Encrypted Graph Routing for Private Pathfinding;;;Katina Thongvong, Nektarios Georgios Tsoutsos;;;2026/3270;;;last_week;;;none;;;2026-12-09;;;lattice
 EVKEM: Post-Quantum Mutual Authentication for Electric Vehicle Charging;;;Katina Thongvong, Nektarios Georgios Tsoutsos;;;2026/3269;;;last_week;;;none;;;2026-12-09;;;lattice
 Vayu: Efficient Privacy-Preserving Text Generation with KV Cache;;;Lawrence Lim, Sohaib, Vikas Kalagi, Divyakant Agrawal, Amr El Abbadi;;;2026/3266;;;last_week;;;none;;;2026-12-09;;;lattice
-Survival of the Compressible: Breaking the Compression Barrier in Hertzbleed Analysis of Standardized ML-KEM;;;Tianrun Yu, Ruoyu Ding, Chi Cheng, Yanbin Pan, Jian Weng;;;2026/3259;;;last_week;;;none;;;2026-12-08;;;lattice
-Breaking LBSP, a Lattice-Based Batch-Verifiable Signature Scheme for VANETs;;;Abhilash M H;;;2026/3257;;;last_week;;;none;;;2026-12-08;;;lattice
+Survival of the Compressible: Breaking the Compression Barrier in Hertzbleed Analysis of Standardized ML-KEM;;;Tianrun Yu, Ruoyu Ding, Chi Cheng, Yanbin Pan, Jian Weng;;;2026/3259;;;last_month;;;none;;;2026-12-08;;;lattice
+Breaking LBSP, a Lattice-Based Batch-Verifiable Signature Scheme for VANETs;;;Abhilash M H;;;2026/3257;;;last_month;;;none;;;2026-12-08;;;lattice
 Approximate Common Divisors and Learning with Errors: The Cost and Benefit of Integrality;;;Nick Howgrave-Graham;;;2026/3249;;;last_month;;;none;;;2026-12-07;;;lattice
 Amortizing SDitH Proofs: Direct Sums and Joint Signatures;;;Alessandro Budroni, Maja Lie, Benjamin Marsh;;;2026/3247;;;last_month;;;none;;;2026-12-07;;;code
 If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography;;;Sanjay Deshpande, Jakub Szefer;;;2026/3242;;;last_month;;;none;;;2026-12-07;;;lattice
@@ -124,8 +124,8 @@ CKKS Acceleration for Next-Wave Homomorphic Encryption;;;Xuan Wang, Sanjay Deshp
 Adaptively Secure Batched IBE from LWE;;;Jiaqi Cheng, Pratish Datta;;;2026/2919;;;last_month;;;none;;;2026-11-16;;;lattice
 Recovering HQC Secret Key from Distance Spectrum using Side-Channel Attack;;;Magali Salom, Angélique Lopez, Valentin Vasseur, Gabriel Zaid;;;2026/2914;;;last_month;;;none;;;2026-11-16;;;code
 From Decoding Leakage to Full Key Recovery: A Single-Trace Attack on FALCON;;;Merve Karabulut, Panasayya Yalla, Reza Azarderakhsh, Mehran Mozaffari Kermani;;;2026/2908;;;last_month;;;none;;;2026-11-16;;;lattice
-Bounds of Falcon's Fast Fourier Sampler with Fixed-Point Arithmetic;;;Vincent Hwang;;;2026/2902;;;last_month;;;none;;;2026-11-15;;;lattice
-Communication-Efficient Threshold-CKKS Aggregation for Secure Cross-Silo Federated Learning;;;Jihyung Kook, Dokyeong Kang, Eunsang Lee;;;2026/2897;;;last_month;;;none;;;2026-11-15;;;lattice
+Bounds of Falcon's Fast Fourier Sampler with Fixed-Point Arithmetic;;;Vincent Hwang;;;2026/2902;;;last_year;;;none;;;2026-11-15;;;lattice
+Communication-Efficient Threshold-CKKS Aggregation for Secure Cross-Silo Federated Learning;;;Jihyung Kook, Dokyeong Kang, Eunsang Lee;;;2026/2897;;;last_year;;;none;;;2026-11-15;;;lattice
 Concrete Quantum Circuit Implementations and Resource Estimates for the Quantum 3 and 4-Sieves;;;MohamadAli Khajeian;;;2026/2895;;;last_year;;;none;;;2026-11-14;;;lattice
 Phase-Hiding Programmable Bootstrapping with Online Client Assistance;;;Xingke Chai;;;2026/2892;;;last_year;;;none;;;2026-11-14;;;lattice
 FALCON-PARE: Full-Range Side-Channel Key Recovery of Falcon via Prior-Enhanced Evidence;;;Shuyi Chen, Yuejun Liu, Jingdian Ming, Wei Cheng, Yuhan Zhao, Yongbin Zhou;;;2026/2888;;;last_year;;;none;;;2026-11-13;;;lattice

@@ -1,3 +1,4 @@
+Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;last_week;;;none;;;2026-12-15;;;lattice
 The computational cost of learning quantum processes;;;Zi-Shen Li, Entong He, Yuxiang Yang;;;2612.22786;;;last_week;;;none;;;2026-12-14;;;lattice
 ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;last_week;;;none;;;2026-12-14;;;lattice
 Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2612.21408;;;last_week;;;none;;;2026-12-14;;;lattice
@@ -10,8 +11,8 @@ A Computational Study of Maximally Equidistributed Decimated GFSR Pseudorandom N
 Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_week;;;none;;;2026-12-09;;;lattice
 Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_week;;;none;;;2026-12-09;;;lattice
 Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
-Learning from Modular Bits with an Application to Post-Quantum Encryption;;;Rustem Takhanov;;;2612.17488;;;last_week;;;none;;;2026-12-08;;;lattice
-Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_week;;;none;;;2026-12-08;;;lattice
+Learning from Modular Bits with an Application to Post-Quantum Encryption;;;Rustem Takhanov;;;2612.17488;;;last_month;;;none;;;2026-12-08;;;lattice
+Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_month;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_month;;;none;;;2026-12-06;;;code
 ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs;;;Ge Yu, Jianan Mu, Liang Kong, Tenghui Hua, Jing Ye, Huawei Li;;;2612.08522;;;last_month;;;none;;;2026-12-05;;;lattice
 Lattice Analogues of Vertex Colouring: From Hypergraphs to Rank-Metric Codes;;;Koji Imamura;;;2612.06942;;;last_month;;;none;;;2026-12-04;;;code
@@ -38,7 +39,7 @@ Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulati
 Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data;;;Linru Zhang, Jun Jie Sim, Xiangning Wang, Jiahao Zhong, Kaiyu Zhou, Huanyi Ye, Yongsen Zheng, Lushan Song, Xiaojian Liang, Yingting Liu, Yujing Sun, Huaxiong Wang, Pu Duan, Kwok-Yan Lam;;;2611.27175;;;last_month;;;none;;;2026-11-20;;;lattice
 Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouyang;;;2611.24265;;;last_month;;;none;;;2026-11-18;;;lattice
 Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_month;;;none;;;2026-11-17;;;lattice
-The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_month;;;none;;;2026-11-15;;;code
+The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_year;;;none;;;2026-11-15;;;code
 New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams;;;Yong Jin, Yuhao Ning, Dengming Xu, Chengming Duan;;;2611.19070;;;last_year;;;none;;;2026-11-14;;;code
 Latroids on Young's Lattice;;;Gianira N. Alfarano, Sebastian Degen;;;2611.15501;;;last_year;;;none;;;2026-11-11;;;code
 An Architecture for Real-Time Quantum Error Correction with Neutral Atoms;;;X. Wang, Y. Jing, Z. Yu, S. Wang, D. Niu, Y. Liu, T. Xiao, A. Yang, J. Han, Y. Wu, X. Lv;;;2611.15104;;;last_year;;;none;;;2026-11-11;;;code
@@ -342,6 +343,3 @@ A Statistical Side-Channel Risk Model for Timing Variability in Lattice-Based Po
 DNA-HHE: Dual-mode Near-network Accelerator for Hybrid Homomorphic Encryption on the Edge;;;Yifan Zhao, Xinglong Yu, Yi Sun, Honglin Kuang, Jun Han;;;2512.18589;;;last_year;;;none;;;2025-12-21;;;lattice
 Theodosian: A Deep Dive into Memory-Hierarchy-Centric FHE Acceleration;;;Wonseok Choi, Hyunah Yu, Jongmin Kim, Hyesung Ji, Jaiyoung Park, Jung Ho Ahn;;;2512.18345;;;last_year;;;none;;;2025-12-20;;;lattice
 A distance-free approach to generalized weights;;;Andrea Di Giusto, Elisa Gorla, Alberto Ravagnani;;;2512.17542;;;last_year;;;none;;;2025-12-19;;;code
-Certified-Everlasting Quantum NIZK Proofs;;;Nikhil Pappu;;;2512.13628;;;last_year;;;none;;;2025-12-15;;;lattice
-The maximum number of nonzero weights of linear rank-metric codes;;;Chiara Castello, Paolo Santonastaso, Martin Scotti;;;2512.13162;;;last_year;;;none;;;2025-12-15;;;code
-OptHQC: Optimize HQC for High-Performance Post-Quantum Cryptography;;;Ben Dong, Hui Feng, Qian Wang;;;2512.12904;;;last_year;;;none;;;2025-12-15;;;code
