@@ -1,3 +1,5 @@
+Rethinking $\mathsf{r}\text{-}\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem;;;Giuseppe D'Alconzo, Andrea Gangemi, Lorenzo Romano, Giuliano Romeo;;;2612.26769;;;last_week;;;none;;;2026-12-16;;;code
+Auditing Backdoors in Quantum Learning Models with Queries and State Copies;;;Hassan Khodaiemehr, Chen Feng;;;2612.25424;;;last_week;;;none;;;2026-12-15;;;lattice
 Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;last_week;;;none;;;2026-12-15;;;lattice
 The computational cost of learning quantum processes;;;Zi-Shen Li, Entong He, Yuxiang Yang;;;2612.22786;;;last_week;;;none;;;2026-12-14;;;lattice
 ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;last_week;;;none;;;2026-12-14;;;lattice
@@ -8,9 +10,9 @@ CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;
 Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_week;;;none;;;2026-12-10;;;lattice
 Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_week;;;none;;;2026-12-10;;;code
 A Computational Study of Maximally Equidistributed Decimated GFSR Pseudorandom Number Generators;;;Hiroshi Haramoto, Kosei Kawamura;;;2612.19182;;;last_week;;;none;;;2026-12-10;;;lattice
-Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_week;;;none;;;2026-12-09;;;lattice
-Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_week;;;none;;;2026-12-09;;;lattice
-Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_week;;;none;;;2026-12-09;;;lattice
+Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_month;;;none;;;2026-12-09;;;lattice
+Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_month;;;none;;;2026-12-09;;;lattice
+Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_month;;;none;;;2026-12-09;;;lattice
 Learning from Modular Bits with an Application to Post-Quantum Encryption;;;Rustem Takhanov;;;2612.17488;;;last_month;;;none;;;2026-12-08;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2612.12546;;;last_month;;;none;;;2026-12-08;;;lattice
 High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography;;;Meir Ariel;;;2612.09780;;;last_month;;;none;;;2026-12-06;;;code
