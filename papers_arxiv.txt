@@ -1,3 +1,5 @@
+Entropic $q$-polymatroids and representability by rank-metric codes;;;Johan Vester Dinesen;;;2612.29205;;;last_week;;;none;;;2026-12-17;;;code
+A McEliece cryptosystem supported by non-linear skew polynomials;;;José Gómez-Torrecillas, F. J. lobillo, Gabriel Navarro;;;2612.28407;;;last_week;;;none;;;2026-12-17;;;code
 Rethinking $\mathsf{r}\text{-}\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem;;;Giuseppe D'Alconzo, Andrea Gangemi, Lorenzo Romano, Giuliano Romeo;;;2612.26769;;;last_week;;;none;;;2026-12-16;;;code
 Auditing Backdoors in Quantum Learning Models with Queries and State Copies;;;Hassan Khodaiemehr, Chen Feng;;;2612.25424;;;last_week;;;none;;;2026-12-15;;;lattice
 Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;last_week;;;none;;;2026-12-15;;;lattice
@@ -7,9 +9,9 @@ Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group
 A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis;;;Soheil Zibakhsh, Pedram Aghazadeh, Gabrielle De Micheli, Farinaz Koushanfar;;;2612.20304;;;last_week;;;none;;;2026-12-12;;;lattice
 CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming;;;Yongwoo Oh, Hyoungshick Kim;;;2612.19702;;;last_week;;;none;;;2026-12-12;;;lattice
 CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_week;;;none;;;2026-12-11;;;lattice
-Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_week;;;none;;;2026-12-10;;;lattice
-Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_week;;;none;;;2026-12-10;;;code
-A Computational Study of Maximally Equidistributed Decimated GFSR Pseudorandom Number Generators;;;Hiroshi Haramoto, Kosei Kawamura;;;2612.19182;;;last_week;;;none;;;2026-12-10;;;lattice
+Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_month;;;none;;;2026-12-10;;;lattice
+Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_month;;;none;;;2026-12-10;;;code
+A Computational Study of Maximally Equidistributed Decimated GFSR Pseudorandom Number Generators;;;Hiroshi Haramoto, Kosei Kawamura;;;2612.19182;;;last_month;;;none;;;2026-12-10;;;lattice
 Geometry-Aware Equalization of Zak-OTFS;;;Mudasir Ahmad Sheikh, Robert Calderbank;;;2612.15753;;;last_month;;;none;;;2026-12-09;;;lattice
 Products of five consecutive integers equal to products of two or four consecutive integers;;;Ákos Pintér;;;2612.14525;;;last_month;;;none;;;2026-12-09;;;lattice
 Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds;;;Akihiro Higashitani, Binnan Tu;;;2612.14338;;;last_month;;;none;;;2026-12-09;;;lattice
@@ -40,7 +42,7 @@ TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Infe
 Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation;;;Noah Zeinali Yazdi, Samuel Zeinali Yazdi;;;2611.27909;;;last_month;;;none;;;2026-11-20;;;lattice
 Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data;;;Linru Zhang, Jun Jie Sim, Xiangning Wang, Jiahao Zhong, Kaiyu Zhou, Huanyi Ye, Yongsen Zheng, Lushan Song, Xiaojian Liang, Yingting Liu, Yujing Sun, Huaxiong Wang, Pu Duan, Kwok-Yan Lam;;;2611.27175;;;last_month;;;none;;;2026-11-20;;;lattice
 Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouyang;;;2611.24265;;;last_month;;;none;;;2026-11-18;;;lattice
-Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_month;;;none;;;2026-11-17;;;lattice
+Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_year;;;none;;;2026-11-17;;;lattice
 The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_year;;;none;;;2026-11-15;;;code
 New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams;;;Yong Jin, Yuhao Ning, Dengming Xu, Chengming Duan;;;2611.19070;;;last_year;;;none;;;2026-11-14;;;code
 Latroids on Young's Lattice;;;Gianira N. Alfarano, Sebastian Degen;;;2611.15501;;;last_year;;;none;;;2026-11-11;;;code
