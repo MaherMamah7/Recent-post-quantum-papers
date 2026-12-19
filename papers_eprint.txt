@@ -4,10 +4,9 @@ Efficient SIS$^\infty$ Algorithms with Fewer Columns;;;Tianren Liu, Jiawei Sun;;
 Dense-Key CKKS Bootstrapping at the ModRaise Boundary;;;Minsik Kang, Jiseung Kim, Hyung Tae Lee;;;2026/3333;;;last_week;;;none;;;2026-12-12;;;lattice
 Matrix-Native Bootstrapping for Matrix-Native Fully Homomorphic Encryption;;;Rending Ouyang, Heng Zhang, Pan Xiao, Jian Liu, Cong Zhang, Kui Ren, Chun Chen;;;2026/3331;;;last_week;;;none;;;2026-12-12;;;lattice
 Flipping CRYSTALS: Generic Key Recovery via Rowhammer in Kyber and Dilithium;;;Qian Du, Jinnuo Li, Haodong Jiang, Chi Cheng, Jian Weng;;;2026/3328;;;last_week;;;none;;;2026-12-12;;;lattice
-From Floating-Point to Full-Integer Arithmetic in SOLMAE-512: Implementation and Experimental Evaluation;;;Kwangjo Kim;;;2026/3323;;;last_week;;;none;;;2026-12-12;;;lattice
-$\textsf{DyadocHE}$: Amortized FHEW Bootstrapping over Power-of-Two Cyclotomics;;;Songyu Wu, Binwu Xiang, Jiachen Zhao, Hao Jiang, Yi Deng, Xiaofeng Chen, Kang Yang, Jiang Zhang;;;2026/3321;;;last_week;;;none;;;2026-12-11;;;lattice
-$\textsf{CoSPAR}$: Convolutional Amortized FHEW Bootstrapping from Sparse Secrets;;;Songyu Wu, Binwu Xiang, Hao Jiang, Yi Deng;;;2026/3317;;;last_week;;;none;;;2026-12-11;;;lattice
-Multi-Party Distributed Point Functions From Bilinear Groups;;;Yue Yang, Elaine Shi;;;2026/3301;;;last_week;;;none;;;2026-12-11;;;lattice
+$\textsf{DyadocHE}$: Amortized FHEW Bootstrapping over Power-of-Two Cyclotomics;;;Songyu Wu, Binwu Xiang, Jiachen Zhao, Hao Jiang, Yi Deng, Xiaofeng Chen, Kang Yang, Jiang Zhang;;;2026/3321;;;last_month;;;none;;;2026-12-11;;;lattice
+$\textsf{CoSPAR}$: Convolutional Amortized FHEW Bootstrapping from Sparse Secrets;;;Songyu Wu, Binwu Xiang, Hao Jiang, Yi Deng;;;2026/3317;;;last_month;;;none;;;2026-12-11;;;lattice
+Multi-Party Distributed Point Functions From Bilinear Groups;;;Yue Yang, Elaine Shi;;;2026/3301;;;last_month;;;none;;;2026-12-11;;;lattice
 Verifiable CryptoNets: Proving Neural-Network Inference on Encrypted Data;;;Ignacio Cascudo, Anamaria Costache, Daniele Cozzo, Adrien Dubois, Dario Fiore, Antonio Guimarães, Eduardo Soria-Vazquez;;;2026/3299;;;last_month;;;none;;;2026-12-10;;;lattice
 Exact Covariance Leakage at Ramified Points: Decision Attacks on Known-Covariance Ring/Module-LWE at Even Moduli;;;Nikolas Sapalidis;;;2026/3290;;;last_month;;;none;;;2026-12-09;;;lattice
 Olive: A Hash-Based Successor Chain for Bitcoin Holders;;;Yongge Wang;;;2026/3287;;;last_month;;;https://github.com/olivechain/olive-pub;;;2026-12-09;;;lattice
@@ -112,14 +111,14 @@ LNRPIR: High Throughput PIR with Flexible Communication-Computation Trade-offs;;
 LaTSEC: Lattice-Based Threshold Signatures with Native Non-Interactive Identifiable Abort and Compact Per-Party Storage;;;Muhammad Arzaki, Muhammed F. Esgin, Markku-Juhani O. Saarinen, Amin Sakzad, Ron Steinfeld;;;2026/2948;;;last_month;;;none;;;2026-11-19;;;lattice
 BOCCHI: Compact Blind SNARK via Malformation-Tolerant Ciphertext Aggregation;;;Ye Yu, Kexi Huang;;;2026/2946;;;last_month;;;none;;;2026-11-19;;;lattice
 A Transparent Post-Quantum Zero-Knowledge Argument for R1CS;;;Vu Hung Tung;;;2026/2943;;;last_month;;;none;;;2026-11-19;;;lattice
-Post-Quantum Adaptive Multiparty NIKE;;;Shafik Nassar, Brent Waters;;;2026/2938;;;last_month;;;none;;;2026-11-18;;;lattice
-Aggregating ML-DSA Signatures Without Recursion: A Cross-Field Argument for the Commitment Hash;;;Jipeng Zhang, Jiaheng Zhang;;;2026/2936;;;last_month;;;none;;;2026-11-18;;;lattice
-A Key Recovery Attack on TRIKE Based on Decoding Failures;;;Alessandro Annechini, Alessandro Barenghi, Gerardo Pelosi;;;2026/2935;;;last_month;;;none;;;2026-11-18;;;code
-Hardware/Software Co-Design of ML-DSA with Random Delay Insertion Against Correlation Power Analysis;;;Salvatore Coppa, Ettore Napoli;;;2026/2933;;;last_month;;;none;;;2026-11-18;;;lattice
-Karu64: An Open RVA23 Processor with Vector Keccak Support;;;Markku-Juhani O. Saarinen, Thomas Szymkowiak;;;2026/2932;;;last_month;;;none;;;2026-11-18;;;lattice
-When Confirmation Tags Are Not Enough: Full Key Recovery from Ordinary Decapsulation Outputs in a HCR-KEM;;;Rafik HAMZA;;;2026/2929;;;last_month;;;none;;;2026-11-18;;;lattice
-Shifting Dark Matter: Two-Query Key Recovery on a Post-Quantum OPRF;;;Hanbeom Shin, Insung Kim, Seokhie Hong, Dongjae Lee;;;2026/2928;;;last_month;;;none;;;2026-11-18;;;code
-On the Hardness of LWE with Trapdoor Hints and Applications to Fuzzy Cryptography;;;Divesh Aggarwal, Aayush Jain, Huijia Lin, Yuetian Wu;;;2026/2927;;;last_month;;;none;;;2026-11-18;;;lattice
+Post-Quantum Adaptive Multiparty NIKE;;;Shafik Nassar, Brent Waters;;;2026/2938;;;last_year;;;none;;;2026-11-18;;;lattice
+Aggregating ML-DSA Signatures Without Recursion: A Cross-Field Argument for the Commitment Hash;;;Jipeng Zhang, Jiaheng Zhang;;;2026/2936;;;last_year;;;none;;;2026-11-18;;;lattice
+A Key Recovery Attack on TRIKE Based on Decoding Failures;;;Alessandro Annechini, Alessandro Barenghi, Gerardo Pelosi;;;2026/2935;;;last_year;;;none;;;2026-11-18;;;code
+Hardware/Software Co-Design of ML-DSA with Random Delay Insertion Against Correlation Power Analysis;;;Salvatore Coppa, Ettore Napoli;;;2026/2933;;;last_year;;;none;;;2026-11-18;;;lattice
+Karu64: An Open RVA23 Processor with Vector Keccak Support;;;Markku-Juhani O. Saarinen, Thomas Szymkowiak;;;2026/2932;;;last_year;;;none;;;2026-11-18;;;lattice
+When Confirmation Tags Are Not Enough: Full Key Recovery from Ordinary Decapsulation Outputs in a HCR-KEM;;;Rafik HAMZA;;;2026/2929;;;last_year;;;none;;;2026-11-18;;;lattice
+Shifting Dark Matter: Two-Query Key Recovery on a Post-Quantum OPRF;;;Hanbeom Shin, Insung Kim, Seokhie Hong, Dongjae Lee;;;2026/2928;;;last_year;;;none;;;2026-11-18;;;code
+On the Hardness of LWE with Trapdoor Hints and Applications to Fuzzy Cryptography;;;Divesh Aggarwal, Aayush Jain, Huijia Lin, Yuetian Wu;;;2026/2927;;;last_year;;;none;;;2026-11-18;;;lattice
 A Quasipolynomial Quantum Algorithm for the Vector Dihedral Coset Problem with Smooth Modulus;;;Aparna Gupte;;;2026/2925;;;last_year;;;none;;;2026-11-17;;;lattice
 The Swell Protocol: Invite-Bound Hybrid Key Agreement, a Double Ratchet with an ML-KEM Epoch Ratchet, and a Signed Server Statement;;;Ilyas Akbar Almadani;;;2026/2924;;;last_year;;;none;;;2026-11-17;;;lattice
 CKKS Acceleration for Next-Wave Homomorphic Encryption;;;Xuan Wang, Sanjay Deshpande, Jaehyung Kim, Jakub Szefer, Tajana Rosing, Patrick Longa;;;2026/2921;;;last_year;;;none;;;2026-11-17;;;lattice
@@ -929,5 +928,3 @@ LAKE: Lattice-Code Accelerated Kyber Encapsulation;;;Hassan Nasiraee;;;2025/2293
 Achieving CPAD security for BFV: a pragmatic approach;;;Jean-Paul Bultel, Marina Checri, Caroline Fontaine, Marc Renard, Renaud Sirdey, Oana Stan;;;2025/2288;;;last_year;;;none;;;2025-12-19;;;lattice
 Laminate: Succinct SIMD-Friendly Verifiable FHE;;;Kabir Peshawaria, Zeyu Liu, Ben Fisch, Eran Tromer;;;2025/2285;;;last_year;;;none;;;2025-12-19;;;lattice
 Meta-PBS: Compact High-Precision Programmable Bootstrapping;;;Shihe Ma, Tairong Huang, Anyu Wang, Changtong Xu, Tao Wei, Xiaoyun Wang;;;2025/2284;;;last_year;;;none;;;2025-12-19;;;lattice
-On the representation of self-orthogonal codes and applications to cryptography;;;Marco Baldi, Rahmi El Mechri, Paolo Santini, Riccardo Schiavoni;;;2025/2279;;;last_year;;;none;;;2025-12-18;;;code,lattice
-ARION: Attention-Optimized Transformer Inference on Encrypted Data;;;Linhan Yang, Jingwei Chen, Wangchen Dai, Shuai Wang, Wenyuan Wu, Yong Feng;;;2025/2271;;;last_year;;;none;;;2025-12-18;;;lattice

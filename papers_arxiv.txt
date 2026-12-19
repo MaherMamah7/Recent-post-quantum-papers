@@ -8,7 +8,7 @@ ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;
 Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2612.21408;;;last_week;;;none;;;2026-12-14;;;lattice
 A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis;;;Soheil Zibakhsh, Pedram Aghazadeh, Gabrielle De Micheli, Farinaz Koushanfar;;;2612.20304;;;last_week;;;none;;;2026-12-12;;;lattice
 CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming;;;Yongwoo Oh, Hyoungshick Kim;;;2612.19702;;;last_week;;;none;;;2026-12-12;;;lattice
-CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_week;;;none;;;2026-12-11;;;lattice
+CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_month;;;none;;;2026-12-11;;;lattice
 Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_month;;;none;;;2026-12-10;;;lattice
 Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_month;;;none;;;2026-12-10;;;code
 A Computational Study of Maximally Equidistributed Decimated GFSR Pseudorandom Number Generators;;;Hiroshi Haramoto, Kosei Kawamura;;;2612.19182;;;last_month;;;none;;;2026-12-10;;;lattice
@@ -41,7 +41,7 @@ AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs;;;Honghui You, 
 TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference;;;Honghui You, Haoping Yang, Wenzhe Wang, Lei Ju;;;2611.29244;;;last_month;;;none;;;2026-11-22;;;lattice
 Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation;;;Noah Zeinali Yazdi, Samuel Zeinali Yazdi;;;2611.27909;;;last_month;;;none;;;2026-11-20;;;lattice
 Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data;;;Linru Zhang, Jun Jie Sim, Xiangning Wang, Jiahao Zhong, Kaiyu Zhou, Huanyi Ye, Yongsen Zheng, Lushan Song, Xiaojian Liang, Yingting Liu, Yujing Sun, Huaxiong Wang, Pu Duan, Kwok-Yan Lam;;;2611.27175;;;last_month;;;none;;;2026-11-20;;;lattice
-Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouyang;;;2611.24265;;;last_month;;;none;;;2026-11-18;;;lattice
+Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouyang;;;2611.24265;;;last_year;;;none;;;2026-11-18;;;lattice
 Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_year;;;none;;;2026-11-17;;;lattice
 The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_year;;;none;;;2026-11-15;;;code
 New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams;;;Yong Jin, Yuhao Ning, Dengming Xu, Chengming Duan;;;2611.19070;;;last_year;;;none;;;2026-11-14;;;code
