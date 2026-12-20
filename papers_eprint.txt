@@ -1,3 +1,5 @@
+Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2026/3392;;;last_week;;;none;;;2026-12-15;;;lattice
+Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors;;;Yuxiang Ji;;;2026/3388;;;last_week;;;none;;;2026-12-15;;;lattice
 Measuring the Cost of Quantum-Resistant Key Establishment: ML-KEM-512 Compared with RSA-2048 and X25519;;;Siddharth Roy, B. Yochna Rao;;;2026/3384;;;last_week;;;none;;;2026-12-15;;;lattice
 Broadcast Encryption from Plain Learning with Errors;;;Brent Waters, David J. Wu;;;2026/3383;;;last_week;;;none;;;2026-12-15;;;lattice
 LiSTEn: Lattice-Based Silent Threshold Encryption from Programmable Secret Sharing;;;Jiahao Xuan, Amin Sakzad, Ron Steinfeld, Muhammed F. Esgin;;;2026/3379;;;last_week;;;none;;;2026-12-15;;;lattice
