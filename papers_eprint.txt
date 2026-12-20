@@ -1,3 +1,6 @@
+COMFiZ: CORDIC-based Masked Fixed-point SamplerZ;;;Mert Yassi, Ron Steinfeld, Amin Sakzad, Muhammed F. Esgin, Raymond K. Zhao;;;2026/3403;;;last_week;;;none;;;2026-12-16;;;lattice
+Exponentially many swaps in LLL at 𝛿 = 1;;;Yi-Lin Hung;;;2026/3400;;;last_week;;;none;;;2026-12-15;;;lattice
+Beyond the Randomized-Basis: Split-Sieve Attacks on ML-DSA;;;Prashanth Ramakrishna;;;2026/3399;;;last_week;;;none;;;2026-12-15;;;lattice
 Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2026/3392;;;last_week;;;none;;;2026-12-15;;;lattice
 Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors;;;Yuxiang Ji;;;2026/3388;;;last_week;;;none;;;2026-12-15;;;lattice
 Measuring the Cost of Quantum-Resistant Key Establishment: ML-KEM-512 Compared with RSA-2048 and X25519;;;Siddharth Roy, B. Yochna Rao;;;2026/3384;;;last_week;;;none;;;2026-12-15;;;lattice
