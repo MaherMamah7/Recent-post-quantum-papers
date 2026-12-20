@@ -6,8 +6,8 @@ Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;
 The computational cost of learning quantum processes;;;Zi-Shen Li, Entong He, Yuxiang Yang;;;2612.22786;;;last_week;;;none;;;2026-12-14;;;lattice
 ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;last_week;;;none;;;2026-12-14;;;lattice
 Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2612.21408;;;last_week;;;none;;;2026-12-14;;;lattice
-A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis;;;Soheil Zibakhsh, Pedram Aghazadeh, Gabrielle De Micheli, Farinaz Koushanfar;;;2612.20304;;;last_week;;;none;;;2026-12-12;;;lattice
-CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming;;;Yongwoo Oh, Hyoungshick Kim;;;2612.19702;;;last_week;;;none;;;2026-12-12;;;lattice
+A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis;;;Soheil Zibakhsh, Pedram Aghazadeh, Gabrielle De Micheli, Farinaz Koushanfar;;;2612.20304;;;last_month;;;none;;;2026-12-12;;;lattice
+CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming;;;Yongwoo Oh, Hyoungshick Kim;;;2612.19702;;;last_month;;;none;;;2026-12-12;;;lattice
 CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_month;;;none;;;2026-12-11;;;lattice
 Cryptographic Characterization of Randomness Certification;;;Ilya Merkulov, Noam Avidan;;;2612.17642;;;last_month;;;none;;;2026-12-10;;;lattice
 Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction;;;J. Chen, Y. Jing, D. Niu, E. Xiong, W. Geng, C. Zhu, J. Liu, X. Lv;;;2612.17014;;;last_month;;;none;;;2026-12-10;;;code
@@ -346,4 +346,3 @@ Adaptive Trust Consensus for Blockchain IoT: Comparing RL, DRL, and MARL Against
 A Statistical Side-Channel Risk Model for Timing Variability in Lattice-Based Post-Quantum Cryptography;;;Aayush Mainali, Sirjan Ghimire;;;2512.22301;;;last_year;;;none;;;2025-12-26;;;lattice
 DNA-HHE: Dual-mode Near-network Accelerator for Hybrid Homomorphic Encryption on the Edge;;;Yifan Zhao, Xinglong Yu, Yi Sun, Honglin Kuang, Jun Han;;;2512.18589;;;last_year;;;none;;;2025-12-21;;;lattice
 Theodosian: A Deep Dive into Memory-Hierarchy-Centric FHE Acceleration;;;Wonseok Choi, Hyunah Yu, Jongmin Kim, Hyesung Ji, Jaiyoung Park, Jung Ho Ahn;;;2512.18345;;;last_year;;;none;;;2025-12-20;;;lattice
-A distance-free approach to generalized weights;;;Andrea Di Giusto, Elisa Gorla, Alberto Ravagnani;;;2512.17542;;;last_year;;;none;;;2025-12-19;;;code
