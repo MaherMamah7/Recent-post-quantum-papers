@@ -15,9 +15,9 @@ ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;
 COSMIX: Efficient Controlled OverSight for Blockchain Mixers;;;Qi Liu, Lizheng Wang, Yuncong Hu, Kang Yang, Yu Yu;;;2026/3358;;;last_week;;;none;;;2026-12-14;;;lattice
 Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2026/3356;;;last_week;;;none;;;2026-12-14;;;lattice
 Randomizing One-More ISIS: From Polynomial-Time Attacks to LWE Hardness;;;Xukun Wang, Hu Tan;;;2026/3355;;;last_week;;;none;;;2026-12-14;;;lattice
-Pairing-Based Non-Interactive VOLE, Revisited;;;Liqiang Liu, Tianren Liu;;;2026/3353;;;last_week;;;none;;;2026-12-13;;;lattice
-Assumption Cut Sets for Hybrid Cryptography: Common Causes Inside the Post-Quantum Standards;;;Rafael Souza;;;2026/3352;;;last_week;;;none;;;2026-12-13;;;code,lattice
-Efficient SIS$^\infty$ Algorithms with Fewer Columns;;;Tianren Liu, Jiawei Sun;;;2026/3348;;;last_week;;;none;;;2026-12-13;;;lattice
+Pairing-Based Non-Interactive VOLE, Revisited;;;Liqiang Liu, Tianren Liu;;;2026/3353;;;last_month;;;none;;;2026-12-13;;;lattice
+Assumption Cut Sets for Hybrid Cryptography: Common Causes Inside the Post-Quantum Standards;;;Rafael Souza;;;2026/3352;;;last_month;;;none;;;2026-12-13;;;code,lattice
+Efficient SIS$^\infty$ Algorithms with Fewer Columns;;;Tianren Liu, Jiawei Sun;;;2026/3348;;;last_month;;;none;;;2026-12-13;;;lattice
 Dense-Key CKKS Bootstrapping at the ModRaise Boundary;;;Minsik Kang, Jiseung Kim, Hyung Tae Lee;;;2026/3333;;;last_month;;;none;;;2026-12-12;;;lattice
 Matrix-Native Bootstrapping for Matrix-Native Fully Homomorphic Encryption;;;Rending Ouyang, Heng Zhang, Pan Xiao, Jian Liu, Cong Zhang, Kui Ren, Chun Chen;;;2026/3331;;;last_month;;;none;;;2026-12-12;;;lattice
 Flipping CRYSTALS: Generic Key Recovery via Rowhammer in Kyber and Dilithium;;;Qian Du, Jinnuo Li, Haodong Jiang, Chi Cheng, Jian Weng;;;2026/3328;;;last_month;;;none;;;2026-12-12;;;lattice
@@ -120,10 +120,10 @@ Chosen-Ciphertext Security for Nested Proxy Re-Encryption with Restricted Key Ex
 Exact Five-Class Paley Offsets and Sharper Nonlinearity Bounds Exceeding the Patterson-Wiedemann Direct-Sum Threshold;;;Filipe Martins Vono, André Oliveira Naufel de Toledo, Valéria Gonzaga Santos;;;2026/2975;;;last_month;;;none;;;2026-11-21;;;lattice
 Praxis: Practical Witness Encryption for NP;;;David Tse, Nikhil Vanjani, Psi Vesely;;;2026/2971;;;last_month;;;none;;;2026-11-21;;;lattice
 Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS;;;Alberto Centelles Hidalgo, Justin Thaler, Markos Georghiades;;;2026/2970;;;last_month;;;none;;;2026-11-21;;;lattice
-LatPRE: Compact Lattice-Based Proxy Re-Encryption with Security against Honest Re-Encryption Attacks;;;Hongxiao Wang, Mengting Yao, Ron Steinfeld, Muhammed F. Esgin, Amin Sakzad, Jian Weng;;;2026/2964;;;last_month;;;none;;;2026-11-20;;;lattice
-Non-Committing Attribute and Identity-Based Encryption: Constructions and Applications;;;Rishab Goyal, Fuyuki Kitagawa, Venkata Koppula, Ryo Nishimaki, Mahesh Sreekumar Rajasree, Takashi Yamakawa;;;2026/2963;;;last_month;;;none;;;2026-11-20;;;lattice
-How to Hash and Commit Real Values with Dynamic Precision;;;Binyi Chen, Yilei Chen, Zhenghao Guan, Wenjie Li;;;2026/2962;;;last_month;;;none;;;2026-11-20;;;lattice
-Post-Quantum Anonymous Credentials and Blind Signatures from ML-DSA;;;Thibauld Feneuil, Killian Provin, Matthieu Rivain;;;2026/2961;;;last_month;;;none;;;2026-11-20;;;lattice
+LatPRE: Compact Lattice-Based Proxy Re-Encryption with Security against Honest Re-Encryption Attacks;;;Hongxiao Wang, Mengting Yao, Ron Steinfeld, Muhammed F. Esgin, Amin Sakzad, Jian Weng;;;2026/2964;;;last_year;;;none;;;2026-11-20;;;lattice
+Non-Committing Attribute and Identity-Based Encryption: Constructions and Applications;;;Rishab Goyal, Fuyuki Kitagawa, Venkata Koppula, Ryo Nishimaki, Mahesh Sreekumar Rajasree, Takashi Yamakawa;;;2026/2963;;;last_year;;;none;;;2026-11-20;;;lattice
+How to Hash and Commit Real Values with Dynamic Precision;;;Binyi Chen, Yilei Chen, Zhenghao Guan, Wenjie Li;;;2026/2962;;;last_year;;;none;;;2026-11-20;;;lattice
+Post-Quantum Anonymous Credentials and Blind Signatures from ML-DSA;;;Thibauld Feneuil, Killian Provin, Matthieu Rivain;;;2026/2961;;;last_year;;;none;;;2026-11-20;;;lattice
 LNRPIR: High Throughput PIR with Flexible Communication-Computation Trade-offs;;;Liren Xu, Zhe Li;;;2026/2950;;;last_year;;;none;;;2026-11-19;;;lattice
 LaTSEC: Lattice-Based Threshold Signatures with Native Non-Interactive Identifiable Abort and Compact Per-Party Storage;;;Muhammad Arzaki, Muhammed F. Esgin, Markku-Juhani O. Saarinen, Amin Sakzad, Ron Steinfeld;;;2026/2948;;;last_year;;;none;;;2026-11-19;;;lattice
 BOCCHI: Compact Blind SNARK via Malformation-Tolerant Ciphertext Aggregation;;;Ye Yu, Kexi Huang;;;2026/2946;;;last_year;;;none;;;2026-11-19;;;lattice

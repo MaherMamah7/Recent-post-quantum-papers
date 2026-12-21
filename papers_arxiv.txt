@@ -1,3 +1,5 @@
+Two generic constructions for optimal binary linear complementary pairs via Griesmer codes;;;Yansheng Wu, Jong Yoon Hyun;;;2612.30816;;;last_week;;;none;;;2026-12-18;;;code
+Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing;;;Zuhao Zhang, Ruofeng Yang, Haitong Ma, Rasul Tutunov, Dimitris Tsaras, Zhinuo Zhou, Haitham Bou Ammar, Qiaosheng Zhang, Jun Wang, Shuai Li;;;2612.30175;;;last_week;;;https://github.com/lisresearchgroup/math-rsi;;;2026-12-18;;;code
 Entropic $q$-polymatroids and representability by rank-metric codes;;;Johan Vester Dinesen;;;2612.29205;;;last_week;;;none;;;2026-12-17;;;code
 A McEliece cryptosystem supported by non-linear skew polynomials;;;José Gómez-Torrecillas, F. J. lobillo, Gabriel Navarro;;;2612.28407;;;last_week;;;none;;;2026-12-17;;;code
 Rethinking $\mathsf{r}\text{-}\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem;;;Giuseppe D'Alconzo, Andrea Gangemi, Lorenzo Romano, Giuliano Romeo;;;2612.26769;;;last_week;;;none;;;2026-12-16;;;code
@@ -39,8 +41,8 @@ Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension
 NPUFHE: An Efficient CKKS Execution System for Ascend NPUs;;;Ke Chang, Jian Wang, Xuan Xu, Yijing Zong, Jiqiang Liu;;;2611.29353;;;last_month;;;none;;;2026-11-22;;;lattice
 AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs;;;Honghui You, Haoping Yang, Wenzhe Wang, Lei Ju;;;2611.29301;;;last_month;;;none;;;2026-11-22;;;lattice
 TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference;;;Honghui You, Haoping Yang, Wenzhe Wang, Lei Ju;;;2611.29244;;;last_month;;;none;;;2026-11-22;;;lattice
-Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation;;;Noah Zeinali Yazdi, Samuel Zeinali Yazdi;;;2611.27909;;;last_month;;;none;;;2026-11-20;;;lattice
-Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data;;;Linru Zhang, Jun Jie Sim, Xiangning Wang, Jiahao Zhong, Kaiyu Zhou, Huanyi Ye, Yongsen Zheng, Lushan Song, Xiaojian Liang, Yingting Liu, Yujing Sun, Huaxiong Wang, Pu Duan, Kwok-Yan Lam;;;2611.27175;;;last_month;;;none;;;2026-11-20;;;lattice
+Metadata-Private Voice Communication over Tor using Post-Quantum Key Encapsulation;;;Noah Zeinali Yazdi, Samuel Zeinali Yazdi;;;2611.27909;;;last_year;;;none;;;2026-11-20;;;lattice
+Felid: A Flexible and Efficient Design for Transformer Fine-Tuning over Encrypted Data;;;Linru Zhang, Jun Jie Sim, Xiangning Wang, Jiahao Zhong, Kaiyu Zhou, Huanyi Ye, Yongsen Zheng, Lushan Song, Xiaojian Liang, Yingting Liu, Yujing Sun, Huaxiong Wang, Pu Duan, Kwok-Yan Lam;;;2611.27175;;;last_year;;;none;;;2026-11-20;;;lattice
 Retained Encrypted Search with Certified Split Joins;;;Yavor Litchev, Liwen Ouyang;;;2611.24265;;;last_year;;;none;;;2026-11-18;;;lattice
 Can Verifiable PIR Match the Online Efficiency of SimplePIR?;;;Xinxuan Zhang, Ruida Wang, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu;;;2611.22911;;;last_year;;;none;;;2026-11-17;;;lattice
 The ordered sum-rank metric and linearized multiplicity codes: NRT meets sum-rank;;;Umberto Martínez-Peñas;;;2611.19996;;;last_year;;;none;;;2026-11-15;;;code
@@ -264,7 +266,6 @@ Efficient Quantum Fully Homomorphic Encryption;;;Fengxia Liu, Zixian Gong, Kun T
 Efficient Arithmetic-and-Comparison Homomorphic Encryption with Space Switching;;;Erwin Eko Wahyudi, Yan Solihin, Qian Lou;;;2604.19890;;;last_year;;;https://github.com/UCF-Lou-Lab-PET/Universal-BGV;;;2026-04-21;;;lattice
 Subcodes of Lambda-Gabidulin Codes for Compact-Ciphertext Cryptography;;;Freddy Lendé Metouké, Hervé Talé Kalachi, Hermann Tchatchiem Kamche, Ousmane Ndiaye, Sélestin Ndjeya;;;2604.18282;;;last_year;;;none;;;2026-04-20;;;code
 Near-Codewords Aware Bit Flipping Decoding of QC-MDPC Codes;;;Alessio Baldelli, Marco Baldi, Davide De Zuane, Paolo Santini;;;2604.18247;;;last_year;;;none;;;2026-04-20;;;code
-The dimensions of Schur squares of HRS codes;;;Haojie Gu, Zhihao Zhu, Jun Zhang;;;2604.17864;;;last_year;;;none;;;2026-04-20;;;code
 Privacy-Preserving Product-Quantized Approximate Nearest Neighbor Search Framework for Large-scale Datasets via A Hybrid of Fully Homomorphic Encryption and Trusted Execution Environment;;;Shozo Saeki, Minoru Kawahara, Hirohisa Aman;;;2604.17816;;;last_year;;;none;;;2026-04-20;;;lattice
 Module Lattice Security (Part I): Unconditional Verification of Weber's Conjecture for $k \le 12$;;;Ming-Xing Luo;;;2604.15858;;;last_year;;;none;;;2026-04-17;;;lattice
 Accessible Quantum Correlations Under Complexity Constraints;;;Álvaro Yángüez, Noam Avidan, Jan Kochanowski, Thomas A. Hahn;;;2604.15540;;;last_year;;;none;;;2026-04-16;;;lattice
@@ -345,4 +346,3 @@ Post-Quantum Cryptography Key Expansion Method and Anonymous Certificate Scheme 
 Adaptive Trust Consensus for Blockchain IoT: Comparing RL, DRL, and MARL Against Naive, Collusive, Adaptive, Byzantine, and Sleeper Attacks;;;Soham Padia, Dhananjay Vaidya, Ramchandra Mangrulkar;;;2512.22860;;;last_year;;;https://github.com/soham-padia/blockchain-iot-trust;;;2025-12-28;;;lattice
 A Statistical Side-Channel Risk Model for Timing Variability in Lattice-Based Post-Quantum Cryptography;;;Aayush Mainali, Sirjan Ghimire;;;2512.22301;;;last_year;;;none;;;2025-12-26;;;lattice
 DNA-HHE: Dual-mode Near-network Accelerator for Hybrid Homomorphic Encryption on the Edge;;;Yifan Zhao, Xinglong Yu, Yi Sun, Honglin Kuang, Jun Han;;;2512.18589;;;last_year;;;none;;;2025-12-21;;;lattice
-Theodosian: A Deep Dive into Memory-Hierarchy-Centric FHE Acceleration;;;Wonseok Choi, Hyunah Yu, Jongmin Kim, Hyesung Ji, Jaiyoung Park, Jung Ho Ahn;;;2512.18345;;;last_year;;;none;;;2025-12-20;;;lattice
