@@ -1,3 +1,20 @@
+Dovetail: Efficient Aggregation of ML-DSA Signatures;;;Alberto Centelles, Quang Dao, Justin Thaler;;;2026/3543;;;last_week;;;none;;;2026-12-22;;;lattice
+Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments;;;Quang Dao, Markos Georghiades, Amirhossein Khajehpour, Alberto Centelles, Omid Bodaghi, Giuseppe Vitto, Mohammadtaghi Badakhshan, Fengrun Liu, Jiapeng Zhang, Justin Thaler;;;2026/3534;;;last_week;;;none;;;2026-12-22;;;lattice
+Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3532;;;last_week;;;none;;;2026-12-22;;;lattice
+Secret-Key CP-ABE for Unbounded Circuits from Plain LWE;;;Jaehyung Kim;;;2026/3530;;;last_week;;;none;;;2026-12-22;;;lattice
+Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets;;;Ilaria Chillotti, Deokhwa Hong, Hyojun Kim, Yeongmin Lee, Yongwoo Lee, Damien Ligier, Eunmo Yang;;;2026/3528;;;last_week;;;none;;;2026-12-22;;;lattice
+Clock Glitching based Fault Injection Attack on ML-KEM Key Generation;;;Rohit L, Madhumitha Ramaswamy, Puja Mondal, Suparna Kundu, Angshuman Karmakar, Debayan Das;;;2026/3527;;;last_week;;;none;;;2026-12-22;;;lattice
+Shannon Rate Seeded Codes from Indistinguishability Obfuscation;;;Jesko Dujmovic, George Lu, Jad Silbak, Daniel Wichs;;;2026/3523;;;last_week;;;none;;;2026-12-22;;;code,lattice
+The Sorbents of RSA integers;;;Zhengjun Cao, Lihua Liu;;;2026/3522;;;last_week;;;none;;;2026-12-22;;;lattice
+Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\mathbb{F}_{p^2}$;;;Oisin Robinson, Nick Sullivan;;;2026/3521;;;last_week;;;none;;;2026-12-22;;;lattice
+When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces;;;Thomas Debris-Alazard, Maxence Jauberty;;;2026/3518;;;last_week;;;none;;;2026-12-21;;;lattice
+Wrap-Around Attacks on Private Neural Network Inference;;;Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang;;;2026/3508;;;last_week;;;none;;;2026-12-21;;;lattice
+High-Precision Programmable Bootstrapping for Multiparty TFHE with Automorphism-Based Blind Rotation;;;Kang Hoon Lee, Ji Won Yoon;;;2026/3507;;;last_week;;;none;;;2026-12-21;;;lattice
+Solving Concealed ILWE by Graduated Non-Convexity;;;Paco Azevedo Oliveira, Andersson Calle Viera, Nathan Rousselot;;;2026/3504;;;last_week;;;none;;;2026-12-21;;;lattice
+Multi-Input Attribute-Based Encryption from Witness Encryption;;;Shweta Agrawal, Sohto Chiku, Ryuya Hayashi, Shota Yamada;;;2026/3503;;;last_week;;;none;;;2026-12-21;;;lattice
+Certified List Decoding for Compact Lattice KEMs;;;Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren;;;2026/3502;;;last_week;;;none;;;2026-12-21;;;lattice
+HASE: Adaptive Erasure Decoding for HARE;;;Zhihao Zhu, Haojie Gu, Jun Zhang, Yu Li;;;2026/3501;;;last_week;;;none;;;2026-12-21;;;code
+Leveled Fully Homomorphic Encryption from Sparse LPN;;;Abhishek Jain, George Lu;;;2026/3498;;;last_week;;;none;;;2026-12-21;;;lattice
 CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2026/3486;;;last_week;;;none;;;2026-12-20;;;lattice
 CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures;;;Tran Ngo, Edoardo Persichetti, Freeman Slaughter;;;2026/3482;;;last_week;;;none;;;2026-12-19;;;code
 Full-Density SIMD for Homomorphic Secret Sharing;;;Sunghyeon Jo;;;2026/3478;;;last_week;;;none;;;2026-12-19;;;lattice
