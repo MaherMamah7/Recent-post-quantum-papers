@@ -1,3 +1,13 @@
+CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2026/3486;;;last_week;;;none;;;2026-12-20;;;lattice
+CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures;;;Tran Ngo, Edoardo Persichetti, Freeman Slaughter;;;2026/3482;;;last_week;;;none;;;2026-12-19;;;code
+Full-Density SIMD for Homomorphic Secret Sharing;;;Sunghyeon Jo;;;2026/3478;;;last_week;;;none;;;2026-12-19;;;lattice
+Adaptively Secure Attribute-Based Encryption for $\mathsf{NC}^1$ and General Circuits from Lattices;;;George Lu;;;2026/3474;;;last_week;;;none;;;2026-12-19;;;lattice
+Hybrid Post-Quantum and Lightweight Cryptographic Framework for Next-Generation IoT Networks;;;Varun Shukla, Divya Mishra, Atul, Priyanshu Kumar, Azra Iqbal, Laxmi Kushwaha;;;2026/3473;;;last_week;;;none;;;2026-12-19;;;lattice
+Cadence: Efficient Proofs for Approximate Homomorphic Encryption Schemes;;;Anna P. Y. Woo, Quang Dao, Wenting Zheng;;;2026/3470;;;last_week;;;none;;;2026-12-19;;;lattice
+Compact Adaptively-Secure Two-Round Lattice-based Threshold Signatures;;;Rutchathon Chairattana-Apirom, Ting-Chien Huang, Stefano Tessaro;;;2026/3469;;;last_week;;;none;;;2026-12-18;;;lattice
+Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2026/3457;;;last_week;;;none;;;2026-12-18;;;lattice
+SQUID: Efficient Verifiable FHE Beyond RNS;;;Jules Dumezy, Jean-Philippe Bossuat, Pierre-Emmanuel Clet, Olive Chakraborty, Aymen Boudguiga;;;2026/3455;;;last_week;;;none;;;2026-12-18;;;lattice
+Private Set Intersection with Instance-Dependent Communication;;;Aron van Baarsen, Magnus Jensen, Lawrence Roy, Mark Simkin;;;2026/3454;;;last_week;;;none;;;2026-12-18;;;lattice
 How Fast Can You Do the NTT of ML-DSA on ARM Cortex-M4?;;;Tun-You Chien, Han-Hsuan Lin, Bo-Yin Yang;;;2026/3450;;;last_week;;;none;;;2026-12-18;;;lattice
 Tiercel: Three-Party Threshold Falcon with Distributed Key Generation and Key Derivation;;;Baokun Li, Junyi Sun, Guangfu Zeng, Junqing Xiao;;;2026/3449;;;last_week;;;none;;;2026-12-18;;;lattice
 MEBOOT: Modulus-Efficient CKKS Bootstrapping via Small-Gadget Secret Encapsulation;;;Chao Niu, Benqiang Wei, Guang Fan, Liang Kong, Dazhong Li, Lin Sun, Xiaoyun Jia, Yuan Wang, Guoyan Zhang;;;2026/3448;;;last_week;;;none;;;2026-12-18;;;lattice

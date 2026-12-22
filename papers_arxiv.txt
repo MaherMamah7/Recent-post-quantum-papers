@@ -1,3 +1,7 @@
+On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications;;;Muzamil Raheman Shaik, Muhammad Baqer Mollah, Yunpeng Zhang, Kyu In Lee;;;2612.33376;;;last_week;;;none;;;2026-12-20;;;lattice
+CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2612.33042;;;last_week;;;none;;;2026-12-20;;;lattice
+Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2;;;Joshua Bauer, Aurélie Duriez, Christophe Tommasini;;;2612.32581;;;last_week;;;none;;;2026-12-19;;;code
+Compact Assumption-Robust Post-Quantum Signatures;;;Anis Bkakria;;;2612.32281;;;last_week;;;none;;;2026-12-19;;;lattice
 Two generic constructions for optimal binary linear complementary pairs via Griesmer codes;;;Yansheng Wu, Jong Yoon Hyun;;;2612.30816;;;last_week;;;none;;;2026-12-18;;;code
 Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing;;;Zuhao Zhang, Ruofeng Yang, Haitong Ma, Rasul Tutunov, Dimitris Tsaras, Zhinuo Zhou, Haitham Bou Ammar, Qiaosheng Zhang, Jun Wang, Shuai Li;;;2612.30175;;;last_week;;;https://github.com/lisresearchgroup/math-rsi;;;2026-12-18;;;code
 Entropic $q$-polymatroids and representability by rank-metric codes;;;Johan Vester Dinesen;;;2612.29205;;;last_week;;;none;;;2026-12-17;;;code
