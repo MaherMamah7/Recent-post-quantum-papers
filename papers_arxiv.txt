@@ -5,9 +5,9 @@ A McEliece cryptosystem supported by non-linear skew polynomials;;;José Gómez-
 Rethinking $\mathsf{r}\text{-}\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem;;;Giuseppe D'Alconzo, Andrea Gangemi, Lorenzo Romano, Giuliano Romeo;;;2612.26769;;;last_week;;;none;;;2026-12-16;;;code
 Auditing Backdoors in Quantum Learning Models with Queries and State Copies;;;Hassan Khodaiemehr, Chen Feng;;;2612.25424;;;last_week;;;none;;;2026-12-15;;;lattice
 Classical Verification of Quantum Computation without Structure;;;Atul Mantri;;;2612.25138;;;last_week;;;none;;;2026-12-15;;;lattice
-The computational cost of learning quantum processes;;;Zi-Shen Li, Entong He, Yuxiang Yang;;;2612.22786;;;last_week;;;none;;;2026-12-14;;;lattice
-ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;last_week;;;none;;;2026-12-14;;;lattice
-Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2612.21408;;;last_week;;;none;;;2026-12-14;;;lattice
+The computational cost of learning quantum processes;;;Zi-Shen Li, Entong He, Yuxiang Yang;;;2612.22786;;;last_month;;;none;;;2026-12-14;;;lattice
+ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography;;;Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang;;;2612.22348;;;last_month;;;none;;;2026-12-14;;;lattice
+Quantum Public-Key Encryption and Oblivious State Preparation from One-Way Group Actions;;;Tomoyuki Morimae;;;2612.21408;;;last_month;;;none;;;2026-12-14;;;lattice
 A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis;;;Soheil Zibakhsh, Pedram Aghazadeh, Gabrielle De Micheli, Farinaz Koushanfar;;;2612.20304;;;last_month;;;none;;;2026-12-12;;;lattice
 CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming;;;Yongwoo Oh, Hyoungshick Kim;;;2612.19702;;;last_month;;;none;;;2026-12-12;;;lattice
 CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs;;;Kimon Antonios Provatas, Ilias Georgakopoulos-Soares, Samuel-Karim Elyes Benhamou;;;2612.18194;;;last_month;;;none;;;2026-12-11;;;lattice
@@ -345,4 +345,3 @@ Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregati
 Post-Quantum Cryptography Key Expansion Method and Anonymous Certificate Scheme Based on NTRU;;;Abel C. H. Chen;;;2601.07841;;;last_year;;;none;;;2026-01-02;;;lattice
 Adaptive Trust Consensus for Blockchain IoT: Comparing RL, DRL, and MARL Against Naive, Collusive, Adaptive, Byzantine, and Sleeper Attacks;;;Soham Padia, Dhananjay Vaidya, Ramchandra Mangrulkar;;;2512.22860;;;last_year;;;https://github.com/soham-padia/blockchain-iot-trust;;;2025-12-28;;;lattice
 A Statistical Side-Channel Risk Model for Timing Variability in Lattice-Based Post-Quantum Cryptography;;;Aayush Mainali, Sirjan Ghimire;;;2512.22301;;;last_year;;;none;;;2025-12-26;;;lattice
-DNA-HHE: Dual-mode Near-network Accelerator for Hybrid Homomorphic Encryption on the Edge;;;Yifan Zhao, Xinglong Yu, Yi Sun, Honglin Kuang, Jun Han;;;2512.18589;;;last_year;;;none;;;2025-12-21;;;lattice
