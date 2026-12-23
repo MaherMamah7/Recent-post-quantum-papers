@@ -1,3 +1,5 @@
+RaCSS: A Rank-CVE Signature Scheme;;;Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter;;;2026/3556;;;last_week;;;none;;;2026-12-23;;;code
+Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption;;;Shafik Nassar;;;2026/3555;;;last_week;;;none;;;2026-12-23;;;lattice
 One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors;;;Dario Catalano, Valentina Frasca, Emanuele Giunta;;;2026/3551;;;last_week;;;none;;;2026-12-22;;;lattice
 Dovetail: Efficient Aggregation of ML-DSA Signatures;;;Alberto Centelles, Quang Dao, Justin Thaler;;;2026/3543;;;last_week;;;none;;;2026-12-22;;;lattice
 Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments;;;Quang Dao, Markos Georghiades, Amirhossein Khajehpour, Alberto Centelles, Omid Bodaghi, Giuseppe Vitto, Mohammadtaghi Badakhshan, Fengrun Liu, Jiapeng Zhang, Justin Thaler;;;2026/3534;;;last_week;;;none;;;2026-12-22;;;lattice
