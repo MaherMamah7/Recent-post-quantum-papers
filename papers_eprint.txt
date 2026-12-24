@@ -1,3 +1,4 @@
+Fully Homomorphic Encryption from Product Reed–Muller LPN;;;Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu;;;2026/3557;;;last_week;;;none;;;2026-12-23;;;lattice
 RaCSS: A Rank-CVE Signature Scheme;;;Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter;;;2026/3556;;;last_week;;;none;;;2026-12-23;;;code
 Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption;;;Shafik Nassar;;;2026/3555;;;last_week;;;none;;;2026-12-23;;;lattice
 One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors;;;Dario Catalano, Valentina Frasca, Emanuele Giunta;;;2026/3551;;;last_week;;;none;;;2026-12-22;;;lattice
