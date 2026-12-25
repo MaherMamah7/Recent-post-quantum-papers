@@ -1,3 +1,14 @@
+Iris: Asymmetric Two-Party ML-DSA Protocol;;;Li Yao, Zhenkai Hu, Haofei Wang, Kang Yang, Yu Yu;;;2026/3589;;;last_week;;;none;;;2026-12-23;;;lattice
+Implications of Anthropic's Quantum Advances to Noncyclotomic Binomial Field Lattices;;;Charanjit S. Jutla, Chengyu Lin;;;2026/3587;;;last_week;;;none;;;2026-12-23;;;lattice
+Birds of a Feather Fold Together;;;Prashanth Ramakrishna;;;2026/3585;;;last_week;;;none;;;2026-12-23;;;lattice
+$\sqrt{N}$ Broadcast Encryption from LWE with Short Public and Secret Keys;;;Hoeteck Wee;;;2026/3582;;;last_week;;;none;;;2026-12-23;;;lattice
+Message-Private Homomorphic Lattice Encoding: Restricted Multiplication and Beyond;;;Liqiang Liu, Tianren Liu;;;2026/3578;;;last_week;;;none;;;2026-12-23;;;lattice
+Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3576;;;last_week;;;none;;;2026-12-23;;;lattice
+Decomposed SIS and LWE are False for Quasi-Polynomial Moduli;;;Yao-Ching Hsieh, Akshayaram Srinivasan, Hoeteck Wee, David J. Wu;;;2026/3573;;;last_week;;;none;;;2026-12-23;;;lattice
+Gamma: Encrypted AMM with Concentrated Liquidity;;;Jung Hee Cheon, Kevin Choi, Daehyun Jang, Taeseong Kim, Junho Lee;;;2026/3567;;;last_week;;;none;;;2026-12-23;;;lattice
+Airlock: Maliciously Secure Two-Party Decapsulation for Unmodified ML-KEM;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3563;;;last_week;;;none;;;2026-12-23;;;lattice
+Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3562;;;last_week;;;none;;;2026-12-23;;;lattice
+zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism;;;Jipeng Zhang, Jiaheng Zhang;;;2026/3561;;;last_week;;;none;;;2026-12-23;;;lattice
 Fully Homomorphic Encryption from Product Reed–Muller LPN;;;Binwu Xiang, Sihang Pu, Hongrui Cui, Songyu Wu;;;2026/3557;;;last_week;;;none;;;2026-12-23;;;lattice
 RaCSS: A Rank-CVE Signature Scheme;;;Cooper O’Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter;;;2026/3556;;;last_week;;;none;;;2026-12-23;;;code
 Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption;;;Shafik Nassar;;;2026/3555;;;last_week;;;none;;;2026-12-23;;;lattice
