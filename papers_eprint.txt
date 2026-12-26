@@ -1,3 +1,7 @@
+Fully Homomorphic Encryption without Rings: Plain LWE with a Practical Error Refresh;;;Philippe Chartier, Mohammed Lemou;;;2026/3618;;;last_week;;;none;;;2026-12-24;;;lattice
+Adaptively-Secure Weighted Threshold Encryption;;;Zachary Cheslock, Shafik Nassar, Brent Waters, David J. Wu;;;2026/3617;;;last_week;;;none;;;2026-12-24;;;lattice
+LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2026/3612;;;last_week;;;none;;;2026-12-24;;;lattice
+A Self-Reduction for LWE and Improved Reductions for SLWE;;;Ligeng Fan, Changpeng Shao, Hongbo Li;;;2026/3608;;;last_week;;;none;;;2026-12-24;;;lattice
 Wavelet Scattering Transform for Correlation Power Analysis of ML-KEM Pair-Pointwise Multiplication under Temporal Countermeasures;;;Yliess MENET;;;2026/3601;;;last_week;;;none;;;2026-12-24;;;lattice
 On the Power of Indistinguishability Obfuscation, One-Way Functions, and Worst-Case Hardness;;;Kaniuar Bacho, Alexandru Cojocaru, Ryo Nishimaki, Takashi Yamakawa;;;2026/3599;;;last_week;;;none;;;2026-12-23;;;lattice
 Performance Analysis of Additional Signatures for Post-Quantum Cryptography;;;William J. Buchanan;;;2026/3596;;;last_week;;;none;;;2026-12-23;;;lattice
