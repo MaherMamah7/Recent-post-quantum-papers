@@ -10,8 +10,8 @@ On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communicati
 CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2612.33042;;;last_week;;;none;;;2026-12-20;;;lattice
 Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2;;;Joshua Bauer, Aurélie Duriez, Christophe Tommasini;;;2612.32581;;;last_week;;;none;;;2026-12-19;;;code
 Compact Assumption-Robust Post-Quantum Signatures;;;Anis Bkakria;;;2612.32281;;;last_week;;;none;;;2026-12-19;;;lattice
-Two generic constructions for optimal binary linear complementary pairs via Griesmer codes;;;Yansheng Wu, Jong Yoon Hyun;;;2612.30816;;;last_week;;;none;;;2026-12-18;;;code
-Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing;;;Zuhao Zhang, Ruofeng Yang, Haitong Ma, Rasul Tutunov, Dimitris Tsaras, Zhinuo Zhou, Haitham Bou Ammar, Qiaosheng Zhang, Jun Wang, Shuai Li;;;2612.30175;;;last_week;;;https://github.com/lisresearchgroup/math-rsi;;;2026-12-18;;;code
+Two generic constructions for optimal binary linear complementary pairs via Griesmer codes;;;Yansheng Wu, Jong Yoon Hyun;;;2612.30816;;;last_month;;;none;;;2026-12-18;;;code
+Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing;;;Zuhao Zhang, Ruofeng Yang, Haitong Ma, Rasul Tutunov, Dimitris Tsaras, Zhinuo Zhou, Haitham Bou Ammar, Qiaosheng Zhang, Jun Wang, Shuai Li;;;2612.30175;;;last_month;;;https://github.com/lisresearchgroup/math-rsi;;;2026-12-18;;;code
 Entropic $q$-polymatroids and representability by rank-metric codes;;;Johan Vester Dinesen;;;2612.29205;;;last_month;;;none;;;2026-12-17;;;code
 A McEliece cryptosystem supported by non-linear skew polynomials;;;José Gómez-Torrecillas, F. J. lobillo, Gabriel Navarro;;;2612.28407;;;last_month;;;none;;;2026-12-17;;;code
 Rethinking $\mathsf{r}\text{-}\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem;;;Giuseppe D'Alconzo, Andrea Gangemi, Lorenzo Romano, Giuliano Romeo;;;2612.26769;;;last_month;;;none;;;2026-12-16;;;code
@@ -41,10 +41,10 @@ A sharp bound for quasi-orthogonal bases of six-dimensional lattices;;;Pengjie Z
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_month;;;none;;;2026-12-02;;;code
 Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_month;;;none;;;2026-12-01;;;lattice
 Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_month;;;none;;;2026-11-30;;;code,lattice
-Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_month;;;none;;;2026-11-25;;;code
-Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_month;;;none;;;2026-11-25;;;lattice
-Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_month;;;none;;;2026-11-25;;;lattice
-Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;last_month;;;none;;;2026-11-25;;;lattice
+Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_year;;;none;;;2026-11-25;;;code
+Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_year;;;none;;;2026-11-25;;;lattice
+Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_year;;;none;;;2026-11-25;;;lattice
+Bounding the security of the FALCON signature scheme in the quantum random oracle model;;;Kelsey A. Jackson, Carl A. Miller;;;2611.33666;;;last_year;;;none;;;2026-11-25;;;lattice
 A machine learning architecture for scaling of holographic quantum circuits;;;Cliff Sun, Michael L. Wall;;;2611.31867;;;last_year;;;none;;;2026-11-24;;;code
 High Throughput Meets Low Latency: CKKS Functional Bootstrapping on GPUs;;;Carlos Agulló-Domingo, Carlo Pascoe, Óscar Vera-López, Andreea Alexandru, Ahmad Al Badawi, José L. Abellán, Yuriy Polyakov;;;2611.31335;;;last_year;;;none;;;2026-11-23;;;lattice
 From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV;;;Chiara Marcolla, Nadir Murru, Matilda Urani;;;2611.30499;;;last_year;;;none;;;2026-11-23;;;lattice
