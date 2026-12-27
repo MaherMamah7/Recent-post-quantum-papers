@@ -626,7 +626,7 @@ Quantum-Safe Cryptography: A Migration Framework for Legacy Systems Toward NIST 
 On Reduction Probability Models in Lattice Sieving;;;Marc Stevens, Michael Yonli;;;2026/1465;;;last_year;;;none;;;2026-07-17;;;lattice
 Optimal Distributed Monotone-Policy Encryption for DNFs and More from Lattices;;;Jeffrey Champion, David J. Wu;;;2026/1464;;;last_year;;;none;;;2026-07-17;;;lattice
 Power Reveals Timing Conceals - Side-Channel Attacks and Hiding Countermeasures for HQC's Fixed-Weight Vector Sampling;;;Dina Hesse, Markus Krausz, Raagavan Murugananthan, Tabea Wollinger, Tim Güneysu;;;2026/1462;;;last_year;;;none;;;2026-07-17;;;code
-A Practical Key-Recovery Attack on GRAFHEN;;;Jules Dumezy;;;2026/1460;;;last_year;;;none;;;2026-07-17;;;lattice
+Structural and Practical Cryptanalysis of GRAFHEN;;;Jules Dumezy;;;2026/1460;;;last_year;;;none;;;2026-07-17;;;lattice
 Hybrid hash function based on the DLP and SIS problems;;;Dimitri Koshelev, Francesc Sebé;;;2026/1459;;;last_year;;;none;;;2026-07-17;;;lattice
 Optimizing Polynomial Multiplication and Fixed-Weight Sampling for HQC on ARM Cortex-M4;;;Jihoon Jang, Hanbeom Shin, Suhri Kim, Seokhie Hong, Donggeun Kwon;;;2026/1450;;;last_year;;;none;;;2026-07-16;;;code
 `ANSA-IBKEM`: Practical Quantum-Safe Identity-Based Key Encapsulation via Annular NTRU Trapdoors and Standardized PQC Arithmetic Reuse;;;Zhaohui Cheng, Kaixin Xiong;;;2026/1449;;;last_year;;;none;;;2026-07-16;;;lattice
