@@ -8,8 +8,8 @@ Semi-Quantum Money from Trapdoor One-Way Permutations;;;Mohammed Barhoush;;;2612
 When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces;;;Thomas Debris-Alazard, Maxence Jauberty;;;2612.35946;;;last_week;;;none;;;2026-12-21;;;lattice
 On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications;;;Muzamil Raheman Shaik, Muhammad Baqer Mollah, Yunpeng Zhang, Kyu In Lee;;;2612.33376;;;last_week;;;none;;;2026-12-20;;;lattice
 CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2612.33042;;;last_week;;;none;;;2026-12-20;;;lattice
-Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2;;;Joshua Bauer, Aurélie Duriez, Christophe Tommasini;;;2612.32581;;;last_week;;;none;;;2026-12-19;;;code
-Compact Assumption-Robust Post-Quantum Signatures;;;Anis Bkakria;;;2612.32281;;;last_week;;;none;;;2026-12-19;;;lattice
+Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2;;;Joshua Bauer, Aurélie Duriez, Christophe Tommasini;;;2612.32581;;;last_month;;;none;;;2026-12-19;;;code
+Compact Assumption-Robust Post-Quantum Signatures;;;Anis Bkakria;;;2612.32281;;;last_month;;;none;;;2026-12-19;;;lattice
 Two generic constructions for optimal binary linear complementary pairs via Griesmer codes;;;Yansheng Wu, Jong Yoon Hyun;;;2612.30816;;;last_month;;;none;;;2026-12-18;;;code
 Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing;;;Zuhao Zhang, Ruofeng Yang, Haitong Ma, Rasul Tutunov, Dimitris Tsaras, Zhinuo Zhou, Haitham Bou Ammar, Qiaosheng Zhang, Jun Wang, Shuai Li;;;2612.30175;;;last_month;;;https://github.com/lisresearchgroup/math-rsi;;;2026-12-18;;;code
 Entropic $q$-polymatroids and representability by rank-metric codes;;;Johan Vester Dinesen;;;2612.29205;;;last_month;;;none;;;2026-12-17;;;code
@@ -356,4 +356,3 @@ MOZAIK: A Privacy-Preserving Analytics Platform for IoT Data Using MPC and FHE;;
 Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure;;;Milad Rahmati, Nima Rahmati;;;2601.01053;;;last_year;;;none;;;2026-01-03;;;lattice
 Post-Quantum Cryptography Key Expansion Method and Anonymous Certificate Scheme Based on NTRU;;;Abel C. H. Chen;;;2601.07841;;;last_year;;;none;;;2026-01-02;;;lattice
 Adaptive Trust Consensus for Blockchain IoT: Comparing RL, DRL, and MARL Against Naive, Collusive, Adaptive, Byzantine, and Sleeper Attacks;;;Soham Padia, Dhananjay Vaidya, Ramchandra Mangrulkar;;;2512.22860;;;last_year;;;https://github.com/soham-padia/blockchain-iot-trust;;;2025-12-28;;;lattice
-A Statistical Side-Channel Risk Model for Timing Variability in Lattice-Based Post-Quantum Cryptography;;;Aayush Mainali, Sirjan Ghimire;;;2512.22301;;;last_year;;;none;;;2025-12-26;;;lattice
