@@ -42,7 +42,7 @@ Multi-Input Attribute-Based Encryption from Witness Encryption;;;Shweta Agrawal,
 Certified List Decoding for Compact Lattice KEMs;;;Tianpei Lu, Xinyuan Qian, Bingsheng Zhang, Cong Wang, Kui Ren;;;2026/3502;;;last_week;;;none;;;2026-12-21;;;lattice
 HASE: Adaptive Erasure Decoding for HARE;;;Zhihao Zhu, Haojie Gu, Jun Zhang, Yu Li;;;2026/3501;;;last_week;;;none;;;2026-12-21;;;code
 Leveled Fully Homomorphic Encryption from Sparse LPN;;;Abhishek Jain, George Lu;;;2026/3498;;;last_week;;;none;;;2026-12-21;;;lattice
-CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2026/3486;;;last_week;;;none;;;2026-12-20;;;lattice
+CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2026/3486;;;last_month;;;none;;;2026-12-20;;;lattice
 CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures;;;Tran Ngo, Edoardo Persichetti, Freeman Slaughter;;;2026/3482;;;last_month;;;none;;;2026-12-19;;;code
 Full-Density SIMD for Homomorphic Secret Sharing;;;Sunghyeon Jo;;;2026/3478;;;last_month;;;none;;;2026-12-19;;;lattice
 Adaptively Secure Attribute-Based Encryption for $\mathsf{NC}^1$ and General Circuits from Lattices;;;George Lu;;;2026/3474;;;last_month;;;none;;;2026-12-19;;;lattice
@@ -150,9 +150,9 @@ Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Si
 ML-KEM’s Failure Probability is Tiny, Provably;;;Damien Stehlé;;;2026/3104;;;last_month;;;none;;;2026-11-28;;;lattice
 $\ell_{\infty}$ norm SVP in $\widetilde{O}(3^n)$;;;Yiming Gao;;;2026/3099;;;last_month;;;none;;;2026-11-28;;;lattice
 Falcon Punch: A Practical Electromagnetic Fault Attack on Falcon Signature Verification;;;Gaspard Billaud, Alexis Viandon, Gauthier Cler;;;2026/3095;;;last_month;;;none;;;2026-11-28;;;lattice
-Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory;;;Navid Abapour;;;2026/3088;;;last_month;;;none;;;2026-11-27;;;lattice
-Chord Reduction: Efficient Enumeration in Practical Lattice Attacks;;;Navid Abapour;;;2026/3087;;;last_month;;;none;;;2026-11-27;;;lattice
-Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;last_month;;;none;;;2026-11-27;;;lattice
+Falcon’s Efficient Cousin: Optimal Trapdoor Quality with Linear Signing Memory;;;Navid Abapour;;;2026/3088;;;last_year;;;none;;;2026-11-27;;;lattice
+Chord Reduction: Efficient Enumeration in Practical Lattice Attacks;;;Navid Abapour;;;2026/3087;;;last_year;;;none;;;2026-11-27;;;lattice
+Triptych: Scalable Threshold ML-DSA with Low Online Communication;;;Fangke Li, Hanlin Liu, Xiao Wang, Kang Yang, Yu Yu, Wenhao Zhang;;;2026/3084;;;last_year;;;none;;;2026-11-27;;;lattice
 Parity Leakage and Sparse-Mask Sampling in Distorted-McEliece Pseudorandom Codes;;;Yongge Wang;;;2026/3068;;;last_year;;;none;;;2026-11-26;;;code
 Full Structure Recovery of Linearized Reed–Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2026/3067;;;last_year;;;none;;;2026-11-26;;;code
 One Algebra to Multiply Them All: Fast Homomorphic Linear Algebra in Every Encoding;;;Jonghoo Lee, Guillaume Hanrot, Seongsu Jeon;;;2026/3066;;;last_year;;;none;;;2026-11-26;;;lattice
