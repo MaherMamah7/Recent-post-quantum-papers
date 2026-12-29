@@ -1,11 +1,17 @@
+List Decoding of Hyperderivative Reed--Solomon Codes up to the Singleton Bound;;;Huiyue Lei, Haojie Gu, Jun Zhang;;;2612.44683;;;last_week;;;none;;;2026-12-28;;;code
+Extending Gate Level Optimizations in TFHE: Efficient Ciphertext Plaintext Arithmetic and Applications;;;Faris Serdar Tasel, Ayse Nurdan Saran;;;2612.44421;;;last_week;;;none;;;2026-12-28;;;lattice
+A Note on One-Shot Signatures;;;Andrew Huang;;;2612.44298;;;last_week;;;none;;;2026-12-28;;;lattice
+You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference;;;Jiahao Zhong, Xiangning Wang, Linru Zhang, Yongsen Zheng, Yujing Sun, Ziyao Liu, Huaxiong Wang, Kwok-Yan Lam;;;2612.43682;;;last_week;;;none;;;2026-12-27;;;lattice
+Computed values of the Riemann zeta function on the critical line larger than the previously published maximum;;;Anthony Stahura, Paul Stahura;;;2612.42136;;;last_week;;;none;;;2026-12-25;;;lattice
 Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules;;;Haojie Chen, Chuangqiang Hu, Guorui Ma;;;2612.41117;;;last_week;;;none;;;2026-12-24;;;code
 Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network;;;J. L. Chau, M. Clahsen, J. M. Urco, T. Renkwitz, D. Huyghebaert;;;2612.41069;;;last_week;;;none;;;2026-12-24;;;lattice
 LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2612.41018;;;last_week;;;none;;;2026-12-24;;;lattice
 Non-Interactive Classical Verification of Quantum Computation in the Plain Model;;;Zhili Chen, Bin Cheng, Zhan Yu;;;2612.40447;;;last_week;;;none;;;2026-12-24;;;lattice
+Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU;;;Sunghyeon Jo;;;2612.41522;;;last_week;;;none;;;2026-12-23;;;lattice
 Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2612.38018;;;last_week;;;none;;;2026-12-22;;;lattice
 Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets;;;Mua'ad Alfarajat, Malik Al-Essa, Abeer Al-Hyari, Khaled Aldebei;;;2612.37141;;;last_week;;;none;;;2026-12-22;;;code,lattice
 Semi-Quantum Money from Trapdoor One-Way Permutations;;;Mohammed Barhoush;;;2612.36304;;;last_week;;;none;;;2026-12-22;;;lattice
-When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces;;;Thomas Debris-Alazard, Maxence Jauberty;;;2612.35946;;;last_week;;;none;;;2026-12-21;;;lattice
+When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces;;;Thomas Debris-Alazard, Maxence Jauberty;;;2612.35946;;;last_month;;;none;;;2026-12-21;;;lattice
 On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications;;;Muzamil Raheman Shaik, Muhammad Baqer Mollah, Yunpeng Zhang, Kyu In Lee;;;2612.33376;;;last_month;;;none;;;2026-12-20;;;lattice
 CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2612.33042;;;last_month;;;none;;;2026-12-20;;;lattice
 Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2;;;Joshua Bauer, Aurélie Duriez, Christophe Tommasini;;;2612.32581;;;last_month;;;none;;;2026-12-19;;;code
@@ -355,4 +361,3 @@ Semifields and rank-metric codes from Drinfeld modules;;;Giacomo Micheli, Mihran
 MOZAIK: A Privacy-Preserving Analytics Platform for IoT Data Using MPC and FHE;;;Michiel Van Kenhove, Erik Pohle, Leonard Schild, Martin Zbudila, Merlijn Sebrechts, Filip De Turck, Bruno Volckaert, Aysajan Abidin;;;2601.02245;;;last_year;;;none;;;2026-01-05;;;lattice
 Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure;;;Milad Rahmati, Nima Rahmati;;;2601.01053;;;last_year;;;none;;;2026-01-03;;;lattice
 Post-Quantum Cryptography Key Expansion Method and Anonymous Certificate Scheme Based on NTRU;;;Abel C. H. Chen;;;2601.07841;;;last_year;;;none;;;2026-01-02;;;lattice
-Adaptive Trust Consensus for Blockchain IoT: Comparing RL, DRL, and MARL Against Naive, Collusive, Adaptive, Byzantine, and Sleeper Attacks;;;Soham Padia, Dhananjay Vaidya, Ramchandra Mangrulkar;;;2512.22860;;;last_year;;;https://github.com/soham-padia/blockchain-iot-trust;;;2025-12-28;;;lattice
