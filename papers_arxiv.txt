@@ -1,3 +1,5 @@
+CtrlFormer: Efficient Non-Interactive Secure Transformer Inference without Feature Explosion;;;Linru Zhang, Jiahao Zhong, Yongsen Zheng, Xiangning Wang, Huaxiong Wang, Kwok-Yan Lam;;;2612.45185;;;last_week;;;none;;;2026-12-28;;;lattice
+Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate;;;Yunfan Zhang, Weijun Fang;;;2612.45071;;;last_week;;;none;;;2026-12-28;;;code
 List Decoding of Hyperderivative Reed--Solomon Codes up to the Singleton Bound;;;Huiyue Lei, Haojie Gu, Jun Zhang;;;2612.44683;;;last_week;;;none;;;2026-12-28;;;code
 Extending Gate Level Optimizations in TFHE: Efficient Ciphertext Plaintext Arithmetic and Applications;;;Faris Serdar Tasel, Ayse Nurdan Saran;;;2612.44421;;;last_week;;;none;;;2026-12-28;;;lattice
 A Note on One-Shot Signatures;;;Andrew Huang;;;2612.44298;;;last_week;;;none;;;2026-12-28;;;lattice
