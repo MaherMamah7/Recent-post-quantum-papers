@@ -1,3 +1,6 @@
+More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem;;;Jonathan Katz;;;2612.46855;;;last_week;;;none;;;2026-12-29;;;lattice
+Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2612.46710;;;last_week;;;none;;;2026-12-29;;;lattice
+List decoding binary LDPC codes up to capacity in subexponential time;;;Shashwat Silas;;;2612.45669;;;last_week;;;none;;;2026-12-28;;;code
 CtrlFormer: Efficient Non-Interactive Secure Transformer Inference without Feature Explosion;;;Linru Zhang, Jiahao Zhong, Yongsen Zheng, Xiangning Wang, Huaxiong Wang, Kwok-Yan Lam;;;2612.45185;;;last_week;;;none;;;2026-12-28;;;lattice
 Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate;;;Yunfan Zhang, Weijun Fang;;;2612.45071;;;last_week;;;none;;;2026-12-28;;;code
 List Decoding of Hyperderivative Reed--Solomon Codes up to the Singleton Bound;;;Huiyue Lei, Haojie Gu, Jun Zhang;;;2612.44683;;;last_week;;;none;;;2026-12-28;;;code
@@ -10,9 +13,9 @@ Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor 
 LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2612.41018;;;last_week;;;none;;;2026-12-24;;;lattice
 Non-Interactive Classical Verification of Quantum Computation in the Plain Model;;;Zhili Chen, Bin Cheng, Zhan Yu;;;2612.40447;;;last_week;;;none;;;2026-12-24;;;lattice
 Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU;;;Sunghyeon Jo;;;2612.41522;;;last_week;;;none;;;2026-12-23;;;lattice
-Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2612.38018;;;last_week;;;none;;;2026-12-22;;;lattice
-Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets;;;Mua'ad Alfarajat, Malik Al-Essa, Abeer Al-Hyari, Khaled Aldebei;;;2612.37141;;;last_week;;;none;;;2026-12-22;;;code,lattice
-Semi-Quantum Money from Trapdoor One-Way Permutations;;;Mohammed Barhoush;;;2612.36304;;;last_week;;;none;;;2026-12-22;;;lattice
+Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2612.38018;;;last_month;;;none;;;2026-12-22;;;lattice
+Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets;;;Mua'ad Alfarajat, Malik Al-Essa, Abeer Al-Hyari, Khaled Aldebei;;;2612.37141;;;last_month;;;none;;;2026-12-22;;;code,lattice
+Semi-Quantum Money from Trapdoor One-Way Permutations;;;Mohammed Barhoush;;;2612.36304;;;last_month;;;none;;;2026-12-22;;;lattice
 When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces;;;Thomas Debris-Alazard, Maxence Jauberty;;;2612.35946;;;last_month;;;none;;;2026-12-21;;;lattice
 On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications;;;Muzamil Raheman Shaik, Muhammad Baqer Mollah, Yunpeng Zhang, Kyu In Lee;;;2612.33376;;;last_month;;;none;;;2026-12-20;;;lattice
 CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon;;;Vijay Dahiphale;;;2612.33042;;;last_month;;;none;;;2026-12-20;;;lattice
@@ -87,7 +90,7 @@ Side-Channel Attack Prevention for Post Quantum Cryptography Algorithms: A 3D-Sh
 Syndrome Trellis Decryption in Post-Quantum Cryptography;;;Meir Ariel;;;2610.39873;;;last_year;;;none;;;2026-10-29;;;code
 The use of post-quantum cryptography in the automotive context;;;Mariana do Carmo Barata Gonçalves, Valderi Reis Quietinho Leithardt;;;2610.38632;;;last_year;;;none;;;2026-10-28;;;lattice
 Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems;;;Parth Rajeshkumar Tandel, Elisabeth Fink;;;2610.38479;;;last_year;;;none;;;2026-10-28;;;code
-Rosemary: Efficient and Adaptable In-Storage Acceleration for Fully Homomorphic Encryption;;;Xuan Wang, Tianqi Zhang, Gabrielle De Micheli, Yujin Nam, Keming Fan, Augusto Vega, Minxuan Zhou, Tajana Rosing;;;2610.38262;;;last_year;;;none;;;2026-10-28;;;lattice
+Daisy: Efficient and Heterogeneous In-Storage Acceleration for Fully Homomorphic Encryption;;;Xuan Wang, Tianqi Zhang, Gabrielle De Micheli, Yujin Nam, Keming Fan, Augusto Vega, Minxuan Zhou, Tajana Rosing;;;2610.38262;;;last_year;;;none;;;2026-10-28;;;lattice
 Understanding Post-Quantum Cryptography Adoption: Practices, Challenges, and Evolution in Open-Source Software;;;Souhardya Saha Dip, Moshood A. Fakorede, Krishna Upadhyay, Umar Farooq;;;2610.38054;;;last_year;;;none;;;2026-10-27;;;lattice
 GKS Fully Homomorphic Encryption: Security Analysis;;;John Graham, Soundes Marzougui, Miloš Pavlović, Vladimir Shpilrain;;;2610.37061;;;last_year;;;none;;;2026-10-27;;;lattice
 HqcLethe: Streaming HQC Encapsulation for Tiny Stateless Servers;;;Wind Wong, Klaus v. Gleissenthall;;;2610.36808;;;last_year;;;none;;;2026-10-27;;;code
@@ -171,7 +174,7 @@ A General Construction of Codes from Drinfeld Modules;;;Alessandro Giannoni, Gia
 SVP Is NP-Hard for Some Rank-2 Cyclotomic Modules;;;Jiaqi Liu, Yansong Feng, Yanbin Pan;;;2609.01469;;;last_year;;;none;;;2026-09-01;;;lattice
 Verifiable quantum advantage in extremely low depth;;;Alexandru Gheorghiu;;;2609.01448;;;last_year;;;none;;;2026-09-01;;;lattice
 A New Algebraic Algorithm for LWE;;;Luca Campa, Massimo Fumiani, Arnab Roy;;;2608.29977;;;last_year;;;none;;;2026-08-30;;;lattice
-Obscura-PQ: Post-Quantum Privacy-Preserving Protocol for the Algorand Blockchain Using Lattice-Based Linkable Ring Signatures;;;Navid Azimi;;;2608.22645;;;last_year;;;none;;;2026-08-23;;;lattice
+Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain;;;Navid Azimi;;;2608.22645;;;last_year;;;none;;;2026-08-23;;;lattice
 Key Recovery from Residue-Confined Errors in Pradhan CRT-RLWE;;;Lukasz Olejnik, Bartosz Naskrecki;;;2608.21989;;;last_year;;;none;;;2026-08-22;;;lattice
 Hiding Directions, Leaking Structure: Breaking ArrowCloak through Low-Rank Structure;;;Beijie Liu, Junyi Ouyang, Haoxuan Xu, Vincent Quentin Ulitzsch, Potung Yu, Yajie Zhao, Mengyuan Li;;;2608.21615;;;last_year;;;none;;;2026-08-21;;;lattice
 Verified Pythagorean Composition for Adaptive Cryptographic Games: Noise Flooding in Homomorphic Encryption;;;Yi Lee, Alexandru Cojocaru, Junyi Liu, Xiaodi Wu;;;2608.13846;;;last_year;;;none;;;2026-08-14;;;lattice
