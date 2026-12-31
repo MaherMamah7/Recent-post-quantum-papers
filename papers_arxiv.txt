@@ -1,3 +1,6 @@
+Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption;;;Antonio Guimarães, Chunlei Li, Pierrick Méaux;;;2612.49159;;;last_week;;;none;;;2026-12-30;;;lattice
+Equivalence of Quantum Rank-Metric Codes from Gabidulin Spaces and Paired Twists;;;Ryutaroh Matsumoto, Ferruh Özbudak;;;2612.48546;;;last_week;;;none;;;2026-12-30;;;code
+Practical code-based cryptosystems with a search-to-decision reduction;;;Felix Frelot, Philippe Gaborit, Gilles Zémor;;;2612.47245;;;last_week;;;none;;;2026-12-29;;;code
 More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem;;;Jonathan Katz;;;2612.46855;;;last_week;;;none;;;2026-12-29;;;lattice
 Auditorus: Verifiable Functional Bootstrapping in Less Than a Second;;;Benjamin Benčina, Antonio Guimarães, Russell W. F. Lai, Michał Osadnik;;;2612.46710;;;last_week;;;none;;;2026-12-29;;;lattice
 List decoding binary LDPC codes up to capacity in subexponential time;;;Shashwat Silas;;;2612.45669;;;last_week;;;none;;;2026-12-28;;;code
@@ -12,7 +15,7 @@ Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules;;;Haojie Chen
 Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network;;;J. L. Chau, M. Clahsen, J. M. Urco, T. Renkwitz, D. Huyghebaert;;;2612.41069;;;last_week;;;none;;;2026-12-24;;;lattice
 LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2612.41018;;;last_week;;;none;;;2026-12-24;;;lattice
 Non-Interactive Classical Verification of Quantum Computation in the Plain Model;;;Zhili Chen, Bin Cheng, Zhan Yu;;;2612.40447;;;last_week;;;none;;;2026-12-24;;;lattice
-Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU;;;Sunghyeon Jo;;;2612.41522;;;last_week;;;none;;;2026-12-23;;;lattice
+Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU;;;Sunghyeon Jo;;;2612.41522;;;last_month;;;none;;;2026-12-23;;;lattice
 Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2612.38018;;;last_month;;;none;;;2026-12-22;;;lattice
 Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets;;;Mua'ad Alfarajat, Malik Al-Essa, Abeer Al-Hyari, Khaled Aldebei;;;2612.37141;;;last_month;;;none;;;2026-12-22;;;code,lattice
 Semi-Quantum Money from Trapdoor One-Way Permutations;;;Mohammed Barhoush;;;2612.36304;;;last_month;;;none;;;2026-12-22;;;lattice
@@ -51,7 +54,7 @@ An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navi
 A sharp bound for quasi-orthogonal bases of six-dimensional lattices;;;Pengjie Zhong, Jinquan Luo;;;2612.15583;;;last_month;;;none;;;2026-12-02;;;lattice
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_month;;;none;;;2026-12-02;;;code
 Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_month;;;none;;;2026-12-01;;;lattice
-Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_month;;;none;;;2026-11-30;;;code,lattice
+Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_year;;;none;;;2026-11-30;;;code,lattice
 Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_year;;;none;;;2026-11-25;;;code
 Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_year;;;none;;;2026-11-25;;;lattice
 Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth;;;Anthony Mikhaiel, Essam Ghadafi;;;2611.34229;;;last_year;;;none;;;2026-11-25;;;lattice
@@ -207,7 +210,7 @@ Duality and Reverse Self-Dual Constructions for Hyperderivative Reed-Solomon Cod
 Exploiting Load/Store Leakage of Sparse Vectors for Key Recovery in HQC;;;Gustavo Banegas, Benjamin Smith, Jad Zahreddine;;;2607.19109;;;last_year;;;none;;;2026-07-21;;;code
 Generalized BCH Codes and Twisted Goppa Codes Attaining Their Designed Distances;;;Yaqi Chen, Hao Chen, Cunsheng Ding, Huimin Lao, Chao Liu, Conghui Xie;;;2607.17517;;;last_year;;;none;;;2026-07-20;;;code
 Ciphertext- and Polynomial-Level Optimization for Fully Homomorphic Encryption;;;Seongho Kim, Heelim Choi, Jaemin Kim, Seonyoung Cheon, Dongkwan Kim, Jaeho Lee, Hoyun Youm, Dongyoon Lee, Hanjun Kim, Yongwoo Lee;;;2607.15750;;;last_year;;;none;;;2026-07-17;;;lattice
-Lattice-based extended withdrawability;;;Ramses Fernandez-Valencia;;;2607.14690;;;last_year;;;none;;;2026-07-16;;;lattice
+Lattice-based extended withdrawability;;;Ramses Fernandez;;;2607.14690;;;last_year;;;none;;;2026-07-16;;;lattice
 HORCRUX: A Complete PQC RISC-V eXtension Architecture;;;Alessandra Dolmeta, Valeria Piscopo, Michael Hutter, Maurizio Martina, Guido Masera;;;2607.13939;;;last_year;;;none;;;2026-07-15;;;code,lattice
 A Re-Keying Game for Encrypted Multi-Agent Control under Persistent Threats;;;Sai Sandeep Damera, John S. Baras;;;2607.12742;;;last_year;;;none;;;2026-07-14;;;lattice
 Portable Acceleration of Learning With Errors KEMs for Post-Quantum Cryptography;;;Tiziana Liberati, Nitin Shukla, Simone Rizzo, Elisabetta Boella, Matteo Barbieri, Gabriella Bettonte, Daniele Gregori, Marco Pedicini;;;2607.09541;;;last_year;;;none;;;2026-07-10;;;lattice
