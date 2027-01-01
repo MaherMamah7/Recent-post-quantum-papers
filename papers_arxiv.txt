@@ -1,3 +1,5 @@
+Scalable Private Top-$k$ Retrieval via Rank-Based Selection;;;Jae-yun Kim, Jieun Yun, Saerom Park;;;2612.50193;;;last_week;;;https://github.com/yistarpro/privtopk;;;2026-12-31;;;lattice
+From Variational Quantum Eigensolver Theory to Runtime Test Oracles: A Testing Framework for Hybrid Quantum--Classical Software;;;Avner Bensoussan, Gunel Jahangirova, Mohammad Reza Mousavi;;;2612.49872;;;last_week;;;none;;;2026-12-31;;;code
 Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption;;;Antonio Guimarães, Chunlei Li, Pierrick Méaux;;;2612.49159;;;last_week;;;none;;;2026-12-30;;;lattice
 Equivalence of Quantum Rank-Metric Codes from Gabidulin Spaces and Paired Twists;;;Ryutaroh Matsumoto, Ferruh Özbudak;;;2612.48546;;;last_week;;;none;;;2026-12-30;;;code
 Practical code-based cryptosystems with a search-to-decision reduction;;;Felix Frelot, Philippe Gaborit, Gilles Zémor;;;2612.47245;;;last_week;;;none;;;2026-12-29;;;code
@@ -11,10 +13,10 @@ Extending Gate Level Optimizations in TFHE: Efficient Ciphertext Plaintext Arith
 A Note on One-Shot Signatures;;;Andrew Huang;;;2612.44298;;;last_week;;;none;;;2026-12-28;;;lattice
 You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference;;;Jiahao Zhong, Xiangning Wang, Linru Zhang, Yongsen Zheng, Yujing Sun, Ziyao Liu, Huaxiong Wang, Kwok-Yan Lam;;;2612.43682;;;last_week;;;none;;;2026-12-27;;;lattice
 Computed values of the Riemann zeta function on the critical line larger than the previously published maximum;;;Anthony Stahura, Paul Stahura;;;2612.42136;;;last_week;;;none;;;2026-12-25;;;lattice
-Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules;;;Haojie Chen, Chuangqiang Hu, Guorui Ma;;;2612.41117;;;last_week;;;none;;;2026-12-24;;;code
-Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network;;;J. L. Chau, M. Clahsen, J. M. Urco, T. Renkwitz, D. Huyghebaert;;;2612.41069;;;last_week;;;none;;;2026-12-24;;;lattice
-LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2612.41018;;;last_week;;;none;;;2026-12-24;;;lattice
-Non-Interactive Classical Verification of Quantum Computation in the Plain Model;;;Zhili Chen, Bin Cheng, Zhan Yu;;;2612.40447;;;last_week;;;none;;;2026-12-24;;;lattice
+Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules;;;Haojie Chen, Chuangqiang Hu, Guorui Ma;;;2612.41117;;;last_month;;;none;;;2026-12-24;;;code
+Advances in Coherent and Incoherent MIMO Implementations for Multistatic Meteor Radars: The SIMONe Global Network;;;J. L. Chau, M. Clahsen, J. M. Urco, T. Renkwitz, D. Huyghebaert;;;2612.41069;;;last_month;;;none;;;2026-12-24;;;lattice
+LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2612.41018;;;last_month;;;none;;;2026-12-24;;;lattice
+Non-Interactive Classical Verification of Quantum Computation in the Plain Model;;;Zhili Chen, Bin Cheng, Zhan Yu;;;2612.40447;;;last_month;;;none;;;2026-12-24;;;lattice
 Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU;;;Sunghyeon Jo;;;2612.41522;;;last_month;;;none;;;2026-12-23;;;lattice
 Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE;;;Damiano Abram, Agni Datta;;;2612.38018;;;last_month;;;none;;;2026-12-22;;;lattice
 Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets;;;Mua'ad Alfarajat, Malik Al-Essa, Abeer Al-Hyari, Khaled Aldebei;;;2612.37141;;;last_month;;;none;;;2026-12-22;;;code,lattice
@@ -53,7 +55,7 @@ Cryptography for Secure Cooperation among AI Agents;;;Elette Boyle, Adam Tauman 
 An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA;;;Ayan Biswas, Navin Kashyap, Aditya Gopalan;;;2612.04812;;;last_month;;;none;;;2026-12-03;;;code
 A sharp bound for quasi-orthogonal bases of six-dimensional lattices;;;Pengjie Zhong, Jinquan Luo;;;2612.15583;;;last_month;;;none;;;2026-12-02;;;lattice
 McEliece-type cryptosystem based on propelinear codes;;;Dean Crnković, Andrea Švob;;;2612.03567;;;last_month;;;none;;;2026-12-02;;;code
-Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_month;;;none;;;2026-12-01;;;lattice
+Falcon: A Lifecycle-Aware Cross-Stack Ransomware Detector;;;Prateek Sahu, Alexander Cathis, Jessica Tseng, Andreas Gerstlauer, Mohit Tiwari;;;2612.01011;;;last_year;;;none;;;2026-12-01;;;lattice
 Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies;;;Ignazio Pedone, Stefano Pirandola;;;2611.41023;;;last_year;;;none;;;2026-11-30;;;code,lattice
 Full Structure Recovery of Linearized Reed-Solomon Codes;;;Valentina Astore, Martino Borello, Alain Couvreur;;;2611.34835;;;last_year;;;none;;;2026-11-25;;;code
 Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE;;;Yeoh Wei Zhu, Shaltiel Eloul, Yash Satsangi, Rob Otter;;;2611.34417;;;last_year;;;none;;;2026-11-25;;;lattice
