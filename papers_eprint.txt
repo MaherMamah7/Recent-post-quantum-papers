@@ -18,7 +18,7 @@ More Efficient Functional Bootstrapping for General Functions in Polynomial Modu
 Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain;;;Navid Azimi;;;2026/3669;;;last_week;;;none;;;2026-12-30;;;lattice
 Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains;;;Hyeonhak Kim, Sunyeop Kim, Won Kim, Hanbeom Shin;;;2026/3657;;;last_week;;;none;;;2026-12-27;;;lattice
 PolyCorr: Polynomial Correlations for Malicious MPC with a Dishonest Majority;;;Yuntian Chen, Tianpei Lu, Jingjuan Yu;;;2026/3645;;;last_week;;;none;;;2026-12-26;;;lattice
-A Linear-Loss Reduction from Self-Target Problems to MLWE and better parameter condition;;;Zihan Liu;;;2026/3637;;;last_week;;;none;;;2026-12-25;;;lattice
+Eliminating Self-Target Assumptions with Linear Loss: Direct QROM Reductions to MLWE for Lattice Signatures;;;Zihan Liu, Long Chen, Zhenfeng Zhang;;;2026/3637;;;last_week;;;none;;;2026-12-25;;;lattice
 Predicate Inner Product Functional Encryption from Ring Learning with Errors;;;Uddipana Dowerah, Subhranil Dutta, Shahid Raza;;;2026/3632;;;last_week;;;none;;;2026-12-25;;;lattice
 Verifying HE Computation with Low Server Overhead;;;Jung Hee Cheon, Kyungah Cho;;;2026/3628;;;last_week;;;none;;;2026-12-25;;;lattice
 A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling;;;Jaehyung Kim;;;2026/3627;;;last_week;;;none;;;2026-12-25;;;lattice
