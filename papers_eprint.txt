@@ -1,3 +1,4 @@
+Flapoti: A New Algorithm for Ideal-to-Isogeny Translation with Fixed Ideal;;;Zheng Xu, Keteng Huang, Yi Ouyang, Wei Wei, Guizhen Zhu;;;2026/3724;;;last_week;;;none;;;2026-12-31;;;lattice
 Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited;;;Haoxiang Jin, Zhiheng Wang;;;2026/3722;;;last_week;;;none;;;2026-12-31;;;lattice
 Key Recovery from Noise Refreshing in Diamond iO;;;Jiseung Kim, Changmin Lee;;;2026/3718;;;last_week;;;none;;;2026-12-31;;;lattice
 Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint;;;Bao Ninh;;;2026/3717;;;last_week;;;none;;;2026-12-31;;;lattice
