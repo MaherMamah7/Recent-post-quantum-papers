@@ -18,11 +18,11 @@ More Efficient Functional Bootstrapping for General Functions in Polynomial Modu
 Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain;;;Navid Azimi;;;2026/3669;;;last_week;;;none;;;2026-12-30;;;lattice
 Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains;;;Hyeonhak Kim, Sunyeop Kim, Won Kim, Hanbeom Shin;;;2026/3657;;;last_week;;;none;;;2026-12-27;;;lattice
 PolyCorr: Polynomial Correlations for Malicious MPC with a Dishonest Majority;;;Yuntian Chen, Tianpei Lu, Jingjuan Yu;;;2026/3645;;;last_week;;;none;;;2026-12-26;;;lattice
-Eliminating Self-Target Assumptions with Linear Loss: Direct QROM Reductions to MLWE for Lattice Signatures;;;Zihan Liu, Long Chen, Zhenfeng Zhang;;;2026/3637;;;last_week;;;none;;;2026-12-25;;;lattice
-Predicate Inner Product Functional Encryption from Ring Learning with Errors;;;Uddipana Dowerah, Subhranil Dutta, Shahid Raza;;;2026/3632;;;last_week;;;none;;;2026-12-25;;;lattice
-Verifying HE Computation with Low Server Overhead;;;Jung Hee Cheon, Kyungah Cho;;;2026/3628;;;last_week;;;none;;;2026-12-25;;;lattice
-A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling;;;Jaehyung Kim;;;2026/3627;;;last_week;;;none;;;2026-12-25;;;lattice
-PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE;;;Mohith Krishna Mahesh, Sankari M, Akshay R;;;2026/3624;;;last_week;;;none;;;2026-12-25;;;lattice
+Eliminating Self-Target Assumptions with Linear Loss: Direct QROM Reductions to MLWE for Lattice Signatures;;;Zihan Liu, Long Chen, Zhenfeng Zhang;;;2026/3637;;;last_month;;;none;;;2026-12-25;;;lattice
+Predicate Inner Product Functional Encryption from Ring Learning with Errors;;;Uddipana Dowerah, Subhranil Dutta, Shahid Raza;;;2026/3632;;;last_month;;;none;;;2026-12-25;;;lattice
+Verifying HE Computation with Low Server Overhead;;;Jung Hee Cheon, Kyungah Cho;;;2026/3628;;;last_month;;;none;;;2026-12-25;;;lattice
+A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling;;;Jaehyung Kim;;;2026/3627;;;last_month;;;none;;;2026-12-25;;;lattice
+PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE;;;Mohith Krishna Mahesh, Sankari M, Akshay R;;;2026/3624;;;last_month;;;none;;;2026-12-25;;;lattice
 Fully Homomorphic Encryption without Rings: Plain LWE with a Practical Error Refresh;;;Philippe Chartier, Mohammed Lemou;;;2026/3618;;;last_month;;;none;;;2026-12-24;;;lattice
 Adaptively-Secure Weighted Threshold Encryption;;;Zachary Cheslock, Shafik Nassar, Brent Waters, David J. Wu;;;2026/3617;;;last_month;;;none;;;2026-12-24;;;lattice
 LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography;;;Jieyu Zheng;;;2026/3612;;;last_month;;;none;;;2026-12-24;;;lattice
@@ -146,10 +146,10 @@ Cryptanalysis for Adaptive Learning with Errors Problem;;;Elio Merolle;;;2026/31
 CIPHER: Component-Wise Evaluation on Complex-Packed CKKS for Privacy-Preserving Logistic Regression Inference;;;Zehong Zhou, Jian Liu, Wenhao Wang, Lu Li, Shihao Li, Xiaomei Tang;;;2026/3193;;;last_month;;;none;;;2026-12-03;;;lattice
 Peregrine: Practical MPC-Friendly Post-Quantum Signatures with Falcon Verification;;;Radhika Garg, Yashvanth Kondi, Xiao Wang;;;2026/3192;;;last_month;;;none;;;2026-12-03;;;lattice
 Optimal Bootstrap Placement for CKKS Neural-Network Inference;;;Burak Kucuktopal, Gareth T. Davies, Joppe W. Bos;;;2026/3190;;;last_month;;;none;;;2026-12-03;;;lattice
-A New Algebraic Attack on a Family of RSA-type Systems;;;Mohammed Rahmani, Abderrahmane Nitaj, Mhammed Ziane;;;2026/3177;;;last_month;;;none;;;2026-12-02;;;lattice
-Group-based generalizations of the Learning with Errors problem;;;Delaram Kahrobaei, Carmine Mirra, Antonio Tortora, Maria Tota;;;2026/3172;;;last_month;;;none;;;2026-12-02;;;lattice
-One for One: Single-Trace ML-KEM Key Recovery from a Known Answer Test;;;Yihan Nie, Yuxuan Wang, Yubo Zhao, Zixin He, Wenjing Zheng, Jintong Yu, Shifeng Sun, Pei Cao, Chi Zhang, Dawu Gu;;;2026/3166;;;last_month;;;none;;;2026-12-02;;;lattice
-Order-MLWE: Effective Pairings and Direct Worst-Case Foundations;;;Dongshu Cai, Yijian Liu, Xianhui Lu;;;2026/3163;;;last_month;;;none;;;2026-12-02;;;lattice
+A New Algebraic Attack on a Family of RSA-type Systems;;;Mohammed Rahmani, Abderrahmane Nitaj, Mhammed Ziane;;;2026/3177;;;last_year;;;none;;;2026-12-02;;;lattice
+Group-based generalizations of the Learning with Errors problem;;;Delaram Kahrobaei, Carmine Mirra, Antonio Tortora, Maria Tota;;;2026/3172;;;last_year;;;none;;;2026-12-02;;;lattice
+One for One: Single-Trace ML-KEM Key Recovery from a Known Answer Test;;;Yihan Nie, Yuxuan Wang, Yubo Zhao, Zixin He, Wenjing Zheng, Jintong Yu, Shifeng Sun, Pei Cao, Chi Zhang, Dawu Gu;;;2026/3166;;;last_year;;;none;;;2026-12-02;;;lattice
+Order-MLWE: Effective Pairings and Direct Worst-Case Foundations;;;Dongshu Cai, Yijian Liu, Xianhui Lu;;;2026/3163;;;last_year;;;none;;;2026-12-02;;;lattice
 A Quadratic Modeling of Exact Syndrome Decoding from Carry-Save Adders;;;Ryann Cartor, Madison Mabe, William Youmans;;;2026/3162;;;last_year;;;none;;;2026-12-01;;;code
 An Intuitive Guide, Formal Complexity Audit, and $\mathrm{rank}^4$ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms;;;Aleksey Komissarov;;;2026/3153;;;last_year;;;none;;;2026-12-01;;;lattice
 So You Think PC Oracle Attacks Are Already Optimized? -- Reduced Queries and More Practical Template Attacks;;;Maggie Tran, Julius Hermelink, Erik Mårtensson, Richard Petri, Zhiyuan Zhang, Qian Guo, Thomas Johansson;;;2026/3152;;;last_year;;;none;;;2026-12-01;;;lattice
@@ -1013,4 +1013,3 @@ Accelerating HQC with Additive FFT;;;Ming-Shing Chen, Chun-Ming Chiu, Chun-Tao P
 Efficient Threshold ML-DSA;;;Sofía Celi, Rafaël del Pino, Thomas Espitau, Guilhem Niot, Thomas Prest;;;2026/013;;;last_year;;;none;;;2026-01-05;;;lattice
 HIGH: Harnessing GPU Parallelism for Optimized HQC Performance;;;Jiankuo Dong, Yuze Hou, Shiqin Wang, Letian Sha, Fu Xiao, Zhenjiang Dong, Jingqiang Lin;;;2026/012;;;last_year;;;none;;;2026-01-05;;;code
 SNARGs for NP and Non-Signaling PCPs, Revisited;;;Lalita Devadas, Samuel B. Hopkins, Yael Tauman Kalai, Pravesh K. Kothari, Alex Lombardi, Surya Mathialagan;;;2026/006;;;last_year;;;none;;;2026-01-03;;;lattice
-Batch Arguments with Optimal Communication;;;Nico Döttling, Giulio Malavolta, Omer Paneth;;;2026/003;;;last_year;;;none;;;2026-01-01;;;lattice
